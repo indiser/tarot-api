@@ -1,0 +1,3165 @@
+{
+    "cards": [
+        {
+            "id": 0,
+            "name": "The Fool",
+            "number": 0,
+            "arcana": "Major",
+            "suit": null,
+            "rank": null,
+            "keywords": [
+                "beginnings",
+                "innocence",
+                "spontaneity",
+                "free spirit",
+                "adventure"
+            ],
+            "upright": {
+                "meaning": "New beginnings, fresh start, spontaneity, living in the moment, trusting the universe. The Fool represents the pure potential of embarking on an unknown journey with optimism.",
+                "love": "A new romantic adventure or taking a chance on love. Being open and vulnerable with someone new.",
+                "career": "Starting a new job, launching a venture, or taking a creative risk. Fresh approach to work.",
+                "finance": "Unplanned spending or financial adventure. Caution needed before major investments."
+            },
+            "reversed": {
+                "meaning": "Recklessness, risk-taking without thought, naivety, holding back due to fear, missed opportunities.",
+                "love": "Fear of commitment or jumping into relationships too quickly without thinking.",
+                "career": "Quitting impulsively or being too afraid to take a necessary career risk.",
+                "finance": "Financial recklessness or paralysis in making money decisions."
+            },
+            "element": "Air",
+            "astrology": {
+                "planet": "Uranus",
+                "sign": "Aquarius",
+                "decan": null,
+                "dates": null,
+                "elemental_dignity": null
+            },
+            "yes_no": {
+                "upright": "yes",
+                "reversed": "no",
+                "summary": "A yes for the leap itself; the landing is not shown yet"
+            },
+            "traditional_notes": "With light step, as if earth and its trammels had little power to restrain him, a young man in gorgeous vestments pauses at the brink of a precipice among the great heights of the world; he surveys the blue distance before him-its expanse of sky rather than the prospect below. His act of eager walking is still indicated, though he is stationary at the given moment; his dog is still bounding. The edge which opens on the depth has no terror; it is as if angels were waiting to uphold him, if it came about that he leaped from the height. His countenance is full of intelligence and expectant dream. He has a rose in one hand and in the other a costly wand, from which depends over his right shoulder a wallet curiously embroidered. He is a prince of the other world on his travels through this one-all amidst the morning glory, in the keen air. The sun, which shines behind him, knows whence he came, whither he is going, and how he will return by another path after many days. He is the spirit in search of experience. Many symbols of the Instituted Mysteries are summarized in this card, which reverses, under high warrants, all the confusions that have preceded it.\nIn his Manual of Cartomancy, Grand Orient has a curious suggestion of the office of Mystic Fool, as apart of his process in higher divination; but it might call for more than ordinary gifts to put it into operation. We shall see how the card fares according to the common arts of fortune-telling, and it will be an example, to those who can discern, of the fact, otherwise so evident, that the Trumps Major had no place originally in the arts of psychic gambling, when cards are used as the counters and pretexts. Of the circumstances under which this art arose we know, however, very little. The conventional explanations say that the Fool signifies the flesh, the sensitive life, and by a peculiar satire its subsidiary name was at one time the alchemist, as depicting folly at the most insensate stage.",
+            "image": "https://ik.imagekit.io/h3grqt0fh/images/00-TheFool.webp"
+        },
+        {
+            "id": 1,
+            "name": "The Magician",
+            "number": 1,
+            "arcana": "Major",
+            "suit": null,
+            "rank": null,
+            "keywords": [
+                "willpower",
+                "skill",
+                "manifestation",
+                "resourcefulness",
+                "power"
+            ],
+            "upright": {
+                "meaning": "Manifestation, resourcefulness, inspired action. You have all the tools you need. The Magician represents the ability to turn ideas into reality through willpower and focus.",
+                "love": "Charisma and attraction. A powerful connection where both partners bring their best selves.",
+                "career": "Confidence in your skills. A time to take initiative and showcase your talents.",
+                "finance": "Resourcefulness in money matters. Good time to start a new financial venture."
+            },
+            "reversed": {
+                "meaning": "Manipulation, untapped potential, trickery, wasted talent, cunning.",
+                "love": "Game-playing or manipulation. Someone may be hiding their true intentions.",
+                "career": "Underutilized skills or someone taking credit for your work.",
+                "finance": "Scams or financial manipulation. Check the fine print."
+            },
+            "element": "Fire",
+            "astrology": {
+                "planet": "Mercury",
+                "sign": "Gemini/Virgo",
+                "decan": null,
+                "dates": null,
+                "elemental_dignity": null
+            },
+            "yes_no": {
+                "upright": "yes",
+                "reversed": "no",
+                "summary": "Yes: everything you need is already on the table"
+            },
+            "traditional_notes": "A youthful figure in the robe of a magician, having the countenance of divine Apollo, with smile of confidence and shining eyes. Above his head is the mysterious sign of the Holy Spirit, the sign of life, like an endless cord, forming the figure 8 in a horizontal position . About his waist is a serpent-cincture, the serpent appearing to devour its own tail. This is familiar to most as a conventional symbol of eternity, but here it indicates more especially the eternity of attainment in the spirit. In the Magician's right hand is a wand raised towards heaven, while the left hand is pointing to the earth. This dual sign is known in very high grades of the Instituted Mysteries; it shews the descent of grace, virtue and light, drawn from things above and derived to things below. The suggestion throughout is therefore the possession and communication of the Powers and Gifts of the Spirit. On the table in front of the Magician are the symbols of the four Tarot suits, signifying the elements of natural life, which lie like counters before the adept, and he adapts them as he wills. Beneath are roses and lilies, the flos campi and lilium convallium, changed into garden flowers, to shew the culture of aspiration. This card signifies the divine motive in man, reflecting God, the will in the liberation of its union with that which is above. It is also the unity of individual being on all planes, and in a very high sense it is thought, in the fixation thereof. With further reference to what I have called the sign of life and its connexion with the number 8, it may be remembered that Christian Gnosticism speaks of rebirth in Christ as a change \"unto the Ogdoad.\" The mystic number is termed Jerusalem above, the Land flowing with Milk and Honey, the Holy Spirit and the Land of the Lord. According to Martinism, 8 is the number of Christ.",
+            "image": "https://ik.imagekit.io/h3grqt0fh/images/01-TheMagician.webp"
+        },
+        {
+            "id": 2,
+            "name": "The High Priestess",
+            "number": 2,
+            "arcana": "Major",
+            "suit": null,
+            "rank": null,
+            "keywords": [
+                "intuition",
+                "mystery",
+                "subconscious",
+                "inner knowledge",
+                "wisdom"
+            ],
+            "upright": {
+                "meaning": "Trust your intuition, look beneath the surface, silence is wisdom. The High Priestess represents the bridge between conscious and unconscious mind. Listen to your inner voice.",
+                "love": "Deep intuitive connection. Things are not yet revealed — patience and trust in the process.",
+                "career": "Trust your gut on a business decision. Hidden information may come to light.",
+                "finance": "Follow your intuition about investments. Not everything is as it seems on paper."
+            },
+            "reversed": {
+                "meaning": "Ignoring intuition, secrets revealed, withdrawal, superficial knowledge.",
+                "love": "Secrets in a relationship or denying your true feelings about someone.",
+                "career": "Ignoring workplace politics or refusing to listen to your instincts about a project.",
+                "finance": "Missing subtle financial cues or keeping your head in the sand about money issues."
+            },
+            "element": "Water",
+            "astrology": {
+                "planet": "Moon",
+                "sign": "Cancer",
+                "decan": null,
+                "dates": null,
+                "elemental_dignity": null
+            },
+            "yes_no": {
+                "upright": "yes",
+                "reversed": "no",
+                "summary": "Yes, but the part you cannot see yet decides how"
+            },
+            "traditional_notes": "She has the lunar crescent at her feet, a horned diadem on her head, with a globe in the middle place, and a large solar cross on her breast. The scroll in her hands is inscribed with the word Tora, signifying the Greater Law, the Secret Law and the second sense of the Word. It is partly covered by her mantle, to shew that some things are implied and some spoken. She is seated between the white and black pillars--J. and B.--of the mystic Temple, and the veil of the Temple is behind her: it is embroidered with palms and pomegranates. The vestments are flowing and gauzy, and the mantle suggests light--a shimmering radiance. She has been called occult Science on the threshold of the Sanctuary of Isis, but she is really the Secret Church, the House which is of God and man. She represents also the Second Marriage of the Prince who is no longer of this world; she is the spiritual Bride and Mother, the daughter of the stars and the Higher Garden of Eden. She is, in fine, the Queen of the borrowed light, but this is the light of all. She is the Moon nourished by the milk of the Supernal Mother.\nIn a manner, she is also the Supernal Mother herself--that is to say, she is the bright reflection. It is in this sense of reflection that her truest and highest name in symbolism is Shekinah--the co-habiting glory. According to Kabalism, there is a Shekinah both above and below. In the superior world it is called Binah, the Supernal Understanding which reflects to the emanations that are beneath. In the lower world it is Malkuth--that world being, for this purpose, understood as a blessed Kingdom that with which it is made blessed being the Indwelling Glory. Mystically speaking, the Shekinah is the Spiritual Bride of the just man, and when he reads the Law she gives the Divine meaning. There are some respects in which this card is the highest and holiest of the Greater Arcana.",
+            "image": "https://ik.imagekit.io/h3grqt0fh/images/02-TheHighPriestess.webp"
+        },
+        {
+            "id": 3,
+            "name": "The Empress",
+            "number": 3,
+            "arcana": "Major",
+            "suit": null,
+            "rank": null,
+            "keywords": [
+                "femininity",
+                "abundance",
+                "nature",
+                "nurturing",
+                "fertility"
+            ],
+            "upright": {
+                "meaning": "Abundance, fertility, beauty, nurturing, connection to nature. The Empress embodies the Divine Feminine — creative abundance, growth, and nurturing energy.",
+                "love": "A relationship blooming and growing. Fertility, pregnancy, or deep emotional nurturing.",
+                "career": "Creative projects flourishing. Growth and expansion in business.",
+                "finance": "Financial abundance and comfort. Wealth flowing naturally."
+            },
+            "reversed": {
+                "meaning": "Creative block, dependence, neglect of self-care, emptiness.",
+                "love": "Smothering or codependency. Difficulty nurturing or being nurtured.",
+                "career": "Stalled creative projects or burnout from giving too much.",
+                "finance": "Over-spending on comfort or neglecting financial health."
+            },
+            "element": "Earth",
+            "astrology": {
+                "planet": "Venus",
+                "sign": "Taurus/Libra",
+                "decan": null,
+                "dates": null,
+                "elemental_dignity": null
+            },
+            "yes_no": {
+                "upright": "yes",
+                "reversed": "no",
+                "summary": "Yes: growth, comfort and things coming to fruit"
+            },
+            "traditional_notes": "A stately figure, seated, having rich vestments and royal aspect, as of a daughter of heaven and earth. Her diadem is of twelve stars, gathered in a cluster. The symbol of Venus is on the shield which rests near her. A field of corn is ripening in front of her, and beyond there is a fall of water. The sceptre which she bears is surmounted by the globe of this world. She is the inferior Garden of Eden, the Earthly Paradise, all that is symbolized by the visible house of man. She is not Regina coeli, but she is still refugium peccatorum, the fruitful mother of thousands. There are also certain aspects in which she has been correctly described as desire and the wings thereof, as the woman clothed with the sun, as Gloria Mundi and the veil of the Sanctum Sanctorum; but she is not, I may add, the soul that has attained wings, unless all the symbolism is counted up another and unusual way. She is above all things universal fecundity and the outer sense of the Word. This is obvious, because there is no direct message which has been given to man like that which is borne by woman; but she does not herself carry its interpretation.\nIn another order of ideas, the card of the Empress signifies the door or gate by which an entrance is obtained into this life, as into the Garden of Venus; and then the way which leads out therefrom, into that which is beyond, is the secret known to the High Priestess: it is communicated by her to the elect. Most old attributions of this card are completely wrong on the symbolism--as, for example, its identification with the Word, Divine Nature, the Triad, and so forth.",
+            "image": "https://ik.imagekit.io/h3grqt0fh/images/03-TheEmpress.webp"
+        },
+        {
+            "id": 4,
+            "name": "The Emperor",
+            "number": 4,
+            "arcana": "Major",
+            "suit": null,
+            "rank": null,
+            "keywords": [
+                "authority",
+                "structure",
+                "stability",
+                "power",
+                "protection"
+            ],
+            "upright": {
+                "meaning": "Authority, structure, discipline, stability, leadership. The Emperor represents order, rules, and the masculine principle of building solid foundations through discipline.",
+                "love": "Stable committed relationship. Need for structure and clear boundaries.",
+                "career": "Leadership role, promotion, or authority figure. Time to take charge.",
+                "finance": "Financial stability through discipline. Good time to set budgets and long-term plans."
+            },
+            "reversed": {
+                "meaning": "Rigidity, excessive control, tyranny, lack of discipline, power struggles.",
+                "love": "Controlling partner or power struggles in the relationship.",
+                "career": "Micromanagement or rebellion against authority. Outdated systems.",
+                "finance": "Too rigid with money or financial control issues in relationships."
+            },
+            "element": "Fire",
+            "astrology": {
+                "planet": "Mars",
+                "sign": "Aries",
+                "decan": null,
+                "dates": "March 21 - April 19",
+                "elemental_dignity": null
+            },
+            "yes_no": {
+                "upright": "yes",
+                "reversed": "no",
+                "summary": "Yes, through structure, rules and steady authority"
+            },
+            "traditional_notes": "He has a form of the Crux ansata for his sceptre and a globe in his left hand. He is a crowned monarch--commanding, stately, seated on a throne, the arms of which are fronted by rams' heads. He is executive and realization, the power of this world, here clothed with the highest of its natural attributes. He is occasionally represented as seated on a cubic stone, which, however, confuses some of the issues. He is the virile power, to which the Empress responds, and in this sense is he who seeks to remove the Veil of Isis; yet she remains virgo intacta.\nIt should be understood that this card and that of the Empress do not precisely represent the condition of married life, though this state is implied. On the surface, as I have indicated, they stand for mundane royalty, uplifted on the seats of the mighty; but above this there is the suggestion of another presence. They signify also--and the male figure especially--the higher kingship, occupying the intellectual throne. Hereof is the lordship of thought rather than of the animal world. Both personalities, after their own manner, are \"full of strange experience,\" but theirs is not consciously the wisdom which draws from a higher world. The Emperor has been described as (a) will in its embodied form, but this is only one of its applications, and (b) as an expression of virtualities contained in the Absolute Being--but this is fantasy.",
+            "image": "https://ik.imagekit.io/h3grqt0fh/images/04-TheEmperor.webp"
+        },
+        {
+            "id": 5,
+            "name": "The Hierophant",
+            "number": 5,
+            "arcana": "Major",
+            "suit": null,
+            "rank": null,
+            "keywords": [
+                "tradition",
+                "spiritual guidance",
+                "education",
+                "conformity",
+                "belief"
+            ],
+            "upright": {
+                "meaning": "Spiritual wisdom, tradition, conformity, education, guidance from institutions. The Hierophant represents established belief systems and traditional knowledge.",
+                "love": "Traditional relationship values, commitment through marriage or ceremony.",
+                "career": "Mentorship, training, working within established systems and protocols.",
+                "finance": "Traditional financial advice. Consulting an expert or following proven strategies."
+            },
+            "reversed": {
+                "meaning": "Rebellion, unorthodox approaches, questioning authority, non-conformity.",
+                "love": "Breaking traditions in relationships. Non-traditional partnership structures.",
+                "career": "Challenging workplace norms or leaving a traditional career path.",
+                "finance": "Questioning conventional financial wisdom. Alternative investments."
+            },
+            "element": "Earth",
+            "astrology": {
+                "planet": "Venus",
+                "sign": "Taurus",
+                "decan": null,
+                "dates": "April 20 - May 20",
+                "elemental_dignity": null
+            },
+            "yes_no": {
+                "upright": "yes",
+                "reversed": "no",
+                "summary": "Yes by the established route, no to shortcuts"
+            },
+            "traditional_notes": "He wears the triple crown and is seated between two pillars, but they are not those of the Temple which is guarded by the High Priestess. In his left hand he holds a sceptre terminating in the triple cross, and with his right hand he gives the well-known ecclesiastical sign which is called that of esotericism, distinguishing between the manifest and concealed part of doctrine. It is noticeable in this connexion that the High Priestess makes no sign. At his feet are the crossed keys, and two priestly ministers in albs kneel before him. He has been usually called the Pope, which is a particular application of the more general office that he symbolizes. He is the ruling power of external religion, as the High Priestess is the prevailing genius of the esoteric, withdrawn power. The proper meanings of this card have suffered woeful admixture from nearly all hands. Grand Orient says truly that the Hierophant is the power of the keys, exoteric orthodox doctrine, and the outer side of the life which leads to the doctrine; but he is certainly not the prince of occult doctrine, as another commentator has suggested.\nHe is rather the summa totius theologiæ, when it has passed into the utmost rigidity of expression; but he symbolizes also all things that are righteous and sacred on the manifest side. As such, he is the channel of grace belonging to the world of institution as distinct from that of Nature, and he is the leader of salvation for the human race at large. He is the order and the head of the recognized hierarchy, which is the reflection of another and greater hierarchic order; but it may so happen that the pontiff forgets the significance of this his symbolic state and acts as if he contained within his proper measures all that his sign signifies or his symbol seeks to shew forth. He is not, as it has been thought, philosophy-except on the theological side; he is not inspiration; and he is not religion, although he is a mode of its expression.",
+            "image": "https://ik.imagekit.io/h3grqt0fh/images/05-TheHierophant.webp"
+        },
+        {
+            "id": 6,
+            "name": "The Lovers",
+            "number": 6,
+            "arcana": "Major",
+            "suit": null,
+            "rank": null,
+            "keywords": [
+                "love",
+                "harmony",
+                "relationships",
+                "choices",
+                "alignment"
+            ],
+            "upright": {
+                "meaning": "Love, harmony, meaningful connections, choices aligned with values. The Lovers represent a crossroads where heart and values guide the decision.",
+                "love": "Deep romantic connection, soulmate energy. A significant relationship choice.",
+                "career": "Choosing a career path that aligns with your values. Partnership opportunities.",
+                "finance": "Financial decisions that reflect your values. Joint financial ventures."
+            },
+            "reversed": {
+                "meaning": "Disconnection, imbalance, misalignment of values, broken relationships.",
+                "love": "Relationship challenges, breakups, or values not aligning between partners.",
+                "career": "Career choice driven by pressure rather than passion.",
+                "finance": "Financial decisions that conflict with your values."
+            },
+            "element": "Air",
+            "astrology": {
+                "planet": "Mercury",
+                "sign": "Gemini",
+                "decan": null,
+                "dates": "May 21 - June 20",
+                "elemental_dignity": null
+            },
+            "yes_no": {
+                "upright": "yes",
+                "reversed": "no",
+                "summary": "Yes when the choice is honest; the card is a choice as much as a match"
+            },
+            "traditional_notes": "The sun shines in the zenith, and beneath is a great winged figure with arms extended, pouring down influences. In the foreground are two human figures, male and female, unveiled before each other, as if Adam and Eve when they first occupied the paradise of the earthly body. Behind the man is the Tree of Life, bearing twelve fruits, and the Tree of the Knowledge of Good and Evil is behind the woman; the serpent is twining round it. The figures suggest youth, virginity, innocence and love before it is contaminated by gross material desire. This is in all simplicity the card of human love, here exhibited as part of the way, the truth and the life. It replaces, by recourse to first principles, the old card of marriage, which I have described previously, and the later follies which depicted man between vice and virtue. In a very high sense, the card is a mystery of the Covenant and Sabbath.\nThe suggestion in respect of the woman is that she signifies that attraction towards the sensitive life which carries within it the idea of the Fall of Man, but she is rather the working of a Secret Law of Providence than a willing and conscious temptress. It is through her imputed lapse that man shall arise ultimately, and only by her can he complete himself. The card is therefore in its way another intimation concerning the great mystery of womanhood. The old meanings fall to pieces of necessity with the old pictures, but even as interpretations of the latter, some of them were of the order of commonplace and others were false in symbolism.",
+            "image": "https://ik.imagekit.io/h3grqt0fh/images/06-TheLovers.webp"
+        },
+        {
+            "id": 7,
+            "name": "The Chariot",
+            "number": 7,
+            "arcana": "Major",
+            "suit": null,
+            "rank": null,
+            "keywords": [
+                "willpower",
+                "determination",
+                "victory",
+                "control",
+                "drive"
+            ],
+            "upright": {
+                "meaning": "Willpower, determination, victory through focused effort, overcoming opposition. The Chariot represents triumph through discipline and control.",
+                "love": "Taking control of relationship direction. Strong determination to make it work.",
+                "career": "Career victory through hard work. Ambitious drive leading to success.",
+                "finance": "Financial goals achieved through discipline and determination."
+            },
+            "reversed": {
+                "meaning": "Lack of direction, aggression, obstacles, loss of control, willpower failure.",
+                "love": "Relationship power struggles or losing direction in the partnership.",
+                "career": "Burnout from pushing too hard or losing sight of goals.",
+                "finance": "Reckless financial moves or losing control of budget."
+            },
+            "element": "Water",
+            "astrology": {
+                "planet": "Moon",
+                "sign": "Cancer",
+                "decan": null,
+                "dates": "June 21 - July 22",
+                "elemental_dignity": null
+            },
+            "yes_no": {
+                "upright": "yes",
+                "reversed": "no",
+                "summary": "Yes, won by will and keeping both hands on the reins"
+            },
+            "traditional_notes": "An erect and princely figure carrying a drawn sword and corresponding, broadly speaking, to the traditional description which I have given in the first part. On the shoulders of the victorious hero are supposed to be the Urim and Thummim. He has led captivity captive; he is conquest on all planes--in the mind, in science, in progress, in certain trials of initiation. He has thus replied to the sphinx, and it is on this account that I have accepted the variation of Éliphas Lévi; two sphinxes thus draw his chariot. He is above all things triumph in the mind.\nIt is to be understood for this reason (a) that the question of the sphinx is concerned with a Mystery of Nature and not of the world of Grace, to which the charioteer could offer no answer; (b) that the planes of his conquest are manifest or external and not within himself; (c) that the liberation which he effects may leave himself in the bondage of the logical understanding; (d) that the tests of initiation through which he has passed in triumph are to be understood physically or rationally; and (e) that if he came to the pillars of that Temple between which the High Priestess is seated, he could not open the scroll called Tora, nor if she questioned him could he answer. He is not hereditary royalty and he is not priesthood.",
+            "image": "https://ik.imagekit.io/h3grqt0fh/images/07-TheChariot.webp"
+        },
+        {
+            "id": 8,
+            "name": "Strength",
+            "number": 8,
+            "arcana": "Major",
+            "suit": null,
+            "rank": null,
+            "keywords": [
+                "courage",
+                "inner strength",
+                "compassion",
+                "patience",
+                "gentle power"
+            ],
+            "upright": {
+                "meaning": "Inner strength, courage, compassion, patience, gentle control. True power comes from gentleness and inner fortitude, not domination.",
+                "love": "Gentle strength in relationships. Patience and understanding with your partner.",
+                "career": "Courage to face workplace challenges. Leading with compassion and patience.",
+                "finance": "Financial patience. The discipline to stay the course with long-term plans."
+            },
+            "reversed": {
+                "meaning": "Self-doubt, insecurity, weakness, lack of courage, feeling overwhelmed.",
+                "love": "Losing patience in relationships or feeling emotionally drained.",
+                "career": "Imposter syndrome or feeling unable to handle workplace pressure.",
+                "finance": "Anxiety about money leading to poor decisions."
+            },
+            "element": "Fire",
+            "astrology": {
+                "planet": "Sun",
+                "sign": "Leo",
+                "decan": null,
+                "dates": "July 23 - August 22",
+                "elemental_dignity": null
+            },
+            "yes_no": {
+                "upright": "yes",
+                "reversed": "no",
+                "summary": "A patient yes: steady nerve wins over force"
+            },
+            "traditional_notes": "A woman, over whose head there broods the same symbol of life which we have seen in the card of the Magician, is closing the jaws of a lion. The only point in which this design differs from the conventional presentations is that her beneficent fortitude has already subdued the lion, which is being led by a chain of flowers. For reasons which satisfy myself, this card has been interchanged with that of justice, which is usually numbered eight. As the variation carries nothing with it which will signify to the reader, there is no cause for explanation. Fortitude, in one of its most exalted aspects, is connected with the Divine Mystery of Union; the virtue, of course, operates in all planes, and hence draws on all in its symbolism. It connects also with innocentia inviolata, and with the strength which resides in contemplation.\nThese higher meanings are, however, matters of inference, and I do not suggest that they are transparent on the surface of the card. They are intimated in a concealed manner by the chain of flowers, which signifies, among many other things, the sweet yoke and the light burden of Divine Law, when it has been taken into the heart of hearts. The card has nothing to do with self-confidence in the ordinary sense, though this has been suggested--but it concerns the confidence of those whose strength is God, who have found their refuge in Him. There is one aspect in which the lion signifies the passions, and she who is called Strength is the higher nature in its liberation. It has walked upon the asp and the basilisk and has trodden down the lion and the dragon.",
+            "image": "https://ik.imagekit.io/h3grqt0fh/images/08-Strength.webp"
+        },
+        {
+            "id": 9,
+            "name": "The Hermit",
+            "number": 9,
+            "arcana": "Major",
+            "suit": null,
+            "rank": null,
+            "keywords": [
+                "introspection",
+                "solitude",
+                "wisdom",
+                "reflection",
+                "inner guidance"
+            ],
+            "upright": {
+                "meaning": "Solitude, introspection, inner guidance, soul-searching. Sometimes the wisest choice is to withdraw and seek answers within.",
+                "love": "Time alone needed in relationships. A period of reflection before committing.",
+                "career": "Working independently or pursuing knowledge. A sabbatical or research phase.",
+                "finance": "Careful financial planning and conservative money management."
+            },
+            "reversed": {
+                "meaning": "Isolation, loneliness, withdrawal from others, refusing help.",
+                "love": "Emotional withdrawal from partner. Too much time alone.",
+                "career": "Overworking in isolation or refusing to collaborate.",
+                "finance": "Being too isolated with financial decisions. Need for advice."
+            },
+            "element": "Earth",
+            "astrology": {
+                "planet": "Mercury",
+                "sign": "Virgo",
+                "decan": null,
+                "dates": "August 23 - September 22",
+                "elemental_dignity": null
+            },
+            "yes_no": {
+                "upright": "no",
+                "reversed": "yes",
+                "summary": "No for now: the lantern is for looking, not leaping"
+            },
+            "traditional_notes": "The variation from the conventional models in this card is only that the lamp is not enveloped partially in the mantle of its bearer, who blends the idea of the Ancient of Days with the Light of the World It is a star which shines in the lantern. I have said that this is a card of attainment, and to extend this conception the figure is seen holding up his beacon on an eminence. Therefore the Hermit is not, as Court de Gebelin explained, a wise man in search of truth and justice; nor is he, as a later explanation proposes, an especial example of experience. His beacon intimates that \"where I am, you also may be.\"\nIt is further a card which is understood quite incorrectly when it is connected with the idea of occult isolation, as the protection of personal magnetism against admixture. This is one of the frivolous renderings which we owe to Éliphas Lévi. It has been adopted by the French Order of Martinism and some of us have heard a great deal of the Silent and Unknown Philosophy enveloped by his mantle from the knowledge of the profane. In true Martinism, the significance of the term Philosophe inconnu was of another order. It did not refer to the intended concealment of the Instituted Mysteries, much less of their substitutes, but--like the card itself--to the truth that the Divine Mysteries secure their own protection from those who are unprepared.",
+            "image": "https://ik.imagekit.io/h3grqt0fh/images/09-TheHermit.webp"
+        },
+        {
+            "id": 10,
+            "name": "Wheel of Fortune",
+            "number": 10,
+            "arcana": "Major",
+            "suit": null,
+            "rank": null,
+            "keywords": [
+                "change",
+                "cycles",
+                "destiny",
+                "turning point",
+                "luck"
+            ],
+            "upright": {
+                "meaning": "Change, cycles, destiny, karma, turning point. Life moves in cycles — what goes around comes around. Embrace change as a natural force.",
+                "love": "Fate bringing people together. Relationship going through a cycle of change.",
+                "career": "Career turning point, promotion, or unexpected opportunity.",
+                "finance": "Financial cycles turning upward. Good fortune in money matters."
+            },
+            "reversed": {
+                "meaning": "Bad luck, resistance to change, broken cycles, lack of control.",
+                "love": "Relationship feeling stuck or going in circles. Bad timing.",
+                "career": "Resisting necessary workplace changes. Feeling stuck.",
+                "finance": "Financial downturn or unexpected losses."
+            },
+            "element": "Fire",
+            "astrology": {
+                "planet": "Jupiter",
+                "sign": "Sagittarius/Pisces",
+                "decan": null,
+                "dates": null,
+                "elemental_dignity": null
+            },
+            "yes_no": {
+                "upright": "yes",
+                "reversed": "no",
+                "summary": "Yes: the turn is in your favour, so move while it is"
+            },
+            "traditional_notes": "In this symbol I have again followed the reconstruction of Éliphas Lévi, who has furnished several variants. It is legitimate--as I have intimated--to use Egyptian symbolism when this serves our purpose, provided that no theory of origin is implied therein. I have, however, presented Typhon in his serpent form. The symbolism is, of course, not exclusively Egyptian, as the four Living Creatures of Ezekiel occupy the angles of the card, and the wheel itself follows other indications of Lévi in respect of Ezekiel's vision, as illustrative of the particular Tarot Key. With the French occultist, and in the design itself, the symbolic picture stands for the perpetual motion of a fluidic universe and for the flux of human life. The Sphinx is the equilibrium therein. The transliteration of Taro as Rota is inscribed on the wheel, counterchanged with the letters of the Divine Name--to shew that Providence is implied through all. But this is the Divine intention within, and the similar intention without is exemplified by the four Living Creatures. Sometimes the sphinx is represented couchant on a pedestal above, which defrauds the symbolism by stultifying the essential idea of stability amidst movement.\nBehind the general notion expressed in the symbol there lies the denial of chance and the fatality which is implied therein. It may be added that, from the days of Lévi onward, the occult explanations of this card are--even for occultism itself--of a singularly fatuous kind. It has been said to mean principle, fecundity, virile honour, ruling authority, etc. The findings of common fortune-telling are better than this on their own plane.",
+            "image": "https://ik.imagekit.io/h3grqt0fh/images/10-WheelOfFortune.webp"
+        },
+        {
+            "id": 11,
+            "name": "Justice",
+            "number": 11,
+            "arcana": "Major",
+            "suit": null,
+            "rank": null,
+            "keywords": [
+                "fairness",
+                "truth",
+                "law",
+                "accountability",
+                "balance"
+            ],
+            "upright": {
+                "meaning": "Justice, fairness, truth, cause and effect, legal matters. The scales must be balanced. Honesty and accountability will prevail.",
+                "love": "Fairness in relationships. Honest communication and accountability.",
+                "career": "Legal contracts, fair treatment at work. Truth about a business situation.",
+                "finance": "Fair settlements, tax matters, legal financial decisions."
+            },
+            "reversed": {
+                "meaning": "Injustice, dishonesty, lack of accountability, legal troubles.",
+                "love": "Unfair treatment in relationship. Avoiding accountability.",
+                "career": "Workplace injustice or legal issues. Dishonest colleagues.",
+                "finance": "Financial fraud or unfair contracts."
+            },
+            "element": "Air",
+            "astrology": {
+                "planet": "Venus",
+                "sign": "Libra",
+                "decan": null,
+                "dates": "September 23 - October 22",
+                "elemental_dignity": null
+            },
+            "yes_no": {
+                "upright": "yes",
+                "reversed": "no",
+                "summary": "Yes if your case is fair; the scales do not take sides"
+            },
+            "traditional_notes": "As this card follows the traditional symbolism and carries above all its obvious meanings, there is little to say regarding it outside the few considerations collected in the first part, to which the reader is referred.\nIt will be seen, however, that the figure is seated between pillars, like the High Priestess, and on this account it seems desirable to indicate that the moral principle which deals unto every man according to his works--while, of course, it is in strict analogy with higher things;--differs in its essence from the spiritual justice which is involved in the idea of election. The latter belongs to a mysterious order of Providence, in virtue of which it is possible for certain men to conceive the idea of dedication to the highest things. The operation of this is like the breathing of the Spirit where it wills, and we have no canon of criticism or ground of explanation concerning it. It is analogous to the possession of the fairy gifts and the high gifts and the gracious gifts of the poet: we have them or have not, and their presence is as much a mystery as their absence. The law of Justice is not however involved by either alternative. In conclusion, the pillars of Justice open into one world and the pillars of the High Priestess into another.",
+            "image": "https://ik.imagekit.io/h3grqt0fh/images/11-Justice.webp"
+        },
+        {
+            "id": 12,
+            "name": "The Hanged Man",
+            "number": 12,
+            "arcana": "Major",
+            "suit": null,
+            "rank": null,
+            "keywords": [
+                "surrender",
+                "pause",
+                "new perspective",
+                "sacrifice",
+                "letting go"
+            ],
+            "upright": {
+                "meaning": "Pause, surrender, new perspective, letting go, sacrifice. Sometimes the best action is non-action. See the world from a different angle.",
+                "love": "Taking a relationship pause. Seeing your partnership from a new perspective.",
+                "career": "Waiting period in career. A necessary pause before the next move.",
+                "finance": "Financial holding pattern. Not the time for major money moves."
+            },
+            "reversed": {
+                "meaning": "Stalling, resistance to sacrifice, delay, martyrdom.",
+                "love": "Staying in a relationship that needs to end. Martyr mentality.",
+                "career": "Delays at work or refusing to let go of a failing project.",
+                "finance": "Financial limbo. Unwilling to make necessary cutbacks."
+            },
+            "element": "Water",
+            "astrology": {
+                "planet": "Neptune",
+                "sign": "Pisces",
+                "decan": null,
+                "dates": null,
+                "elemental_dignity": null
+            },
+            "yes_no": {
+                "upright": "no",
+                "reversed": "yes",
+                "summary": "No for action; yes only to waiting and seeing differently"
+            },
+            "traditional_notes": "The gallows from which he is suspended forms a Tau cross, while the figure--from the position of the legs--forms a fylfot cross. There is a nimbus about the head of the seeming martyr. It should be noted (1) that the tree of sacrifice is living wood, with leaves thereon; (2) that the face expresses deep entrancement, not suffering; (3) that the figure, as a whole, suggests life in suspension, but life and not death. It is a card of profound significance, but all the significance is veiled. One of his editors suggests that Éliphas Lévi did not know the meaning, which is unquestionable nor did the editor himself. It has been called falsely a card of martyrdom, a card a of prudence, a card of the Great Work, a card of duty; but we may exhaust all published interpretations and find only vanity. I will say very simply on my own part that it expresses the relation, in one of its aspects, between the Divine and the Universe.\nHe who can understand that the story of his higher nature is imbedded in this symbolism will receive intimations concerning a great awakening that is possible, and will know that after the sacred Mystery of Death there is a glorious Mystery of Resurrection.",
+            "image": "https://ik.imagekit.io/h3grqt0fh/images/12-TheHangedMan.webp"
+        },
+        {
+            "id": 13,
+            "name": "Death",
+            "number": 13,
+            "arcana": "Major",
+            "suit": null,
+            "rank": null,
+            "keywords": [
+                "transformation",
+                "endings",
+                "rebirth",
+                "change",
+                "release"
+            ],
+            "upright": {
+                "meaning": "Transformation, endings leading to new beginnings, release of the old, metamorphosis. Death rarely means physical death — it represents profound inner change.",
+                "love": "Ending of a relationship cycle to make way for something new. Profound personal transformation.",
+                "career": "Job ending or career transformation. Old role dying to make way for new growth.",
+                "finance": "Financial transformation. Closing old accounts and starting fresh."
+            },
+            "reversed": {
+                "meaning": "Resistance to change, stagnation, repeating patterns, refusing to let go.",
+                "love": "Holding onto a dead relationship. Fear of moving on.",
+                "career": "Staying in a dead-end job. Fear of change holding you back.",
+                "finance": "Financial stagnation. Refusing to change money habits."
+            },
+            "element": "Water",
+            "astrology": {
+                "planet": "Pluto",
+                "sign": "Scorpio",
+                "decan": null,
+                "dates": "October 23 - November 21",
+                "elemental_dignity": null
+            },
+            "yes_no": {
+                "upright": "no",
+                "reversed": "yes",
+                "summary": "No to keeping things as they are; the change is the answer"
+            },
+            "traditional_notes": "The veil or mask of life is perpetuated in change, transformation and passage from lower to higher, and this is more fitly represented in the rectified Tarot by one of the apocalyptic visions than by the crude notion of the reaping skeleton. Behind it lies the whole world of ascent in the spirit. The mysterious horseman moves slowly, bearing a black banner emblazoned with the Mystic Rose, which signifies life. Between two pillars on the verge of the horizon there shines the sun of immortality. The horseman carries no visible weapon, but king and child and maiden fall before him, while a prelate with clasped hands awaits his end.\nThere should be no need to point out that the suggestion of death which I have made in connection with the previous card is, of course, to be understood mystically, but this is not the case in the present instance. The natural transit of man to the next stage of his being either is or may be one form of his progress, but the exotic and almost unknown entrance, while still in this life, into the state of mystical death is a change in the form of consciousness and the passage into a state to which ordinary death is neither the path nor gate. The existing occult explanations of the 13th card are, on the whole, better than usual, rebirth, creation, destination, renewal, and the rest.",
+            "image": "https://ik.imagekit.io/h3grqt0fh/images/13-Death.webp"
+        },
+        {
+            "id": 14,
+            "name": "Temperance",
+            "number": 14,
+            "arcana": "Major",
+            "suit": null,
+            "rank": null,
+            "keywords": [
+                "balance",
+                "moderation",
+                "patience",
+                "harmony",
+                "healing"
+            ],
+            "upright": {
+                "meaning": "Balance, moderation, patience, finding middle ground, healing, flow. Life is about integration and harmony — bring opposing forces together.",
+                "love": "Balanced healthy relationship. Patience and compromise with partner.",
+                "career": "Work-life balance. Steady progress through consistent effort.",
+                "finance": "Balanced financial approach. Saving and spending in harmony."
+            },
+            "reversed": {
+                "meaning": "Imbalance, excess, extremes, lack of harmony, impatience.",
+                "love": "Relationship imbalance. One person giving too much or taking too much.",
+                "career": "Overwork or underwork. Lack of moderation in professional life.",
+                "finance": "Extreme spending or extreme frugality. Imbalance."
+            },
+            "element": "Fire",
+            "astrology": {
+                "planet": "Jupiter",
+                "sign": "Sagittarius",
+                "decan": null,
+                "dates": "November 22 - December 21",
+                "elemental_dignity": null
+            },
+            "yes_no": {
+                "upright": "yes",
+                "reversed": "no",
+                "summary": "Yes, through patience, blending and the middle path"
+            },
+            "traditional_notes": "A winged angel, with the sign of the sun upon his forehead and on his breast the square and triangle of the septenary. I speak of him in the masculine sense, but the figure is neither male nor female. It is held to be pouring the essences of life from chalice to chalice. It has one foot upon the earth and one upon waters, thus illustrating the nature of the essences. A direct path goes up to certain heights on the verge of the horizon, and above there is a great light, through which a crown is seen vaguely. Hereof is some part of the Secret of Eternal Life, as it is possible to man in his incarnation. All the conventional emblems are renounced herein.\nSo also are the conventional meanings, which refer to changes in the seasons, perpetual movement of life and even the combination of ideas. It is, moreover, untrue to say that the figure symbolizes the genius of the sun, though it is the analogy of solar light, realized in the third part of our human triplicity. It is called Temperance fantastically, because, when the rule of it obtains in our consciousness, it tempers, combines and harmonises the psychic and material natures. Under that rule we know in our rational part something of whence we came and whither we are going.",
+            "image": "https://ik.imagekit.io/h3grqt0fh/images/14-Temperance.webp"
+        },
+        {
+            "id": 15,
+            "name": "The Devil",
+            "number": 15,
+            "arcana": "Major",
+            "suit": null,
+            "rank": null,
+            "keywords": [
+                "bondage",
+                "addiction",
+                "materialism",
+                "shadow self",
+                "trapped"
+            ],
+            "upright": {
+                "meaning": "Bondage, addiction, materialism, playfulness with dark edges. The chains are self-imposed. Recognize what holds you captive and reclaim your freedom.",
+                "love": "Toxic relationships, codependency, or intense sexual attraction that binds.",
+                "career": "Feeling trapped at work. Unhealthy attachment to money or status.",
+                "finance": "Financial bondage through debt. Material overconsumption."
+            },
+            "reversed": {
+                "meaning": "Release, breaking free, reclaiming power, overcoming addiction.",
+                "love": "Breaking free from a toxic relationship. Reclaiming personal power.",
+                "career": "Leaving a toxic workplace. Breaking free from materialism.",
+                "finance": "Breaking debt cycles. Financial detox and fresh start."
+            },
+            "element": "Earth",
+            "astrology": {
+                "planet": "Saturn",
+                "sign": "Capricorn",
+                "decan": null,
+                "dates": "December 22 - January 19",
+                "elemental_dignity": null
+            },
+            "yes_no": {
+                "upright": "no",
+                "reversed": "yes",
+                "summary": "No: the chains are loose, but you are still wearing them"
+            },
+            "traditional_notes": "The design is an accommodation, mean or harmony, between several motives mentioned in the first part. The Horned Goat of Mendes, with wings like those of a bat, is standing on an altar. At the pit of the stomach there is the sign of Mercury. The right hand is upraised and extended, being the reverse of that benediction which is given by the Hierophant in the fifth card. In the left hand there is a great flaming torch, inverted towards the earth. A reversed pentagram is on the forehead. There is a ring in front of the altar, from which two chains are carried to the necks of two figures, male and female. These are analogous with those of the fifth card, as if Adam and Eve after the Fall. Hereof is the chain and fatality of the material life.\nThe figures are tailed, to signify the animal nature, but there is human intelligence in the faces, and he who is exalted above them is not to be their master for ever. Even now, he is also a bondsman, sustained by the evil that is in him and blind to the liberty of service. With more than his usual derision for the arts which he pretended to respect and interpret as a master therein, Éliphas Lévi affirms that the Baphometic figure is occult science and magic. Another commentator says that in the Divine world it signifies predestination, but there is no correspondence in that world with the things which below are of the brute. What it does signify is the Dweller on the Threshold without the Mystical Garden when those are driven forth therefrom who have eaten the forbidden fruit.",
+            "image": "https://ik.imagekit.io/h3grqt0fh/images/15-TheDevil.webp"
+        },
+        {
+            "id": 16,
+            "name": "The Tower",
+            "number": 16,
+            "arcana": "Major",
+            "suit": null,
+            "rank": null,
+            "keywords": [
+                "sudden change",
+                "upheaval",
+                "revelation",
+                "crisis",
+                "awakening"
+            ],
+            "upright": {
+                "meaning": "Sudden upheaval, revelation, disruption, awakening. The Tower destroys false structures to make way for truth. Painful but necessary.",
+                "love": "Sudden breakup or relationship revelation. Shocking truth coming to light.",
+                "career": "Unexpected job loss or company restructuring. A shake-up that needed to happen.",
+                "finance": "Sudden financial loss or unexpected expense. A financial wake-up call."
+            },
+            "reversed": {
+                "meaning": "Avoiding disaster, resistance to change, delaying the inevitable, personal crisis.",
+                "love": "Trying to prevent relationship collapse. Avoiding the truth.",
+                "career": "Delaying necessary career change. Resisting unavoidable restructuring.",
+                "finance": "Avoiding financial reality. Preventing necessary money changes."
+            },
+            "element": "Fire",
+            "astrology": {
+                "planet": "Mars",
+                "sign": "Aries/Scorpio",
+                "decan": null,
+                "dates": null,
+                "elemental_dignity": null
+            },
+            "yes_no": {
+                "upright": "no",
+                "reversed": "yes",
+                "summary": "No: what is being asked about will not survive the shock"
+            },
+            "traditional_notes": "Occult explanations attached to this card are meagre and mostly disconcerting. It is idle to indicate that it depicts ruin in all its aspects, because it bears this evidence on the surface. It is said further that it contains the first allusion to a material building, but I do not conceive that the Tower is more or less material than the pillars which we have met with in three previous cases. I see nothing to warrant Papus in supposing that it is literally the fall of Adam, but there is more in favour of his alternative--that it signifies the materialization of the spiritual word. The bibliographer Christian imagines that it is the downfall of the mind, seeking to penetrate the mystery of God. I agree rather with Grand Orient that it is the ruin of the House of We, when evil has prevailed therein, and above all that it is the rending of a House of Doctrine. I understand that the reference is, however, to a House of Falsehood. It illustrates also in the most comprehensive way the old truth that \"except the Lord build the house, they labour in vain that build it.\"\nThere is a sense in which the catastrophe is a reflection from the previous card, but not on the side of the symbolism which I have tried to indicate therein. It is more correctly a question of analogy; one is concerned with the fall into the material and animal state, while the other signifies destruction on the intellectual side. The Tower has been spoken of as the chastisement of pride and the intellect overwhelmed in the attempt to penetrate the Mystery of God; but in neither case do these explanations account for the two persons who are the living sufferers. The one is the literal word made void and the other its false interpretation. In yet a deeper sense, it may signify also the end of a dispensation, but there is no possibility here for the consideration of this involved question.",
+            "image": "https://ik.imagekit.io/h3grqt0fh/images/16-TheTower.webp"
+        },
+        {
+            "id": 17,
+            "name": "The Star",
+            "number": 17,
+            "arcana": "Major",
+            "suit": null,
+            "rank": null,
+            "keywords": [
+                "hope",
+                "inspiration",
+                "serenity",
+                "purpose",
+                "renewal"
+            ],
+            "upright": {
+                "meaning": "Hope, inspiration, healing, renewal, serenity, purpose. After the storm comes peace. Trust in the universe and your path forward.",
+                "love": "Healing after heartbreak. Hopeful energy for new love. Spiritual connection.",
+                "career": "Finding your true calling. Creative inspiration. Career aligned with purpose.",
+                "finance": "Financial hope after hardship. Generosity and trusting abundance."
+            },
+            "reversed": {
+                "meaning": "Despair, lack of faith, discouragement, hopelessness, uninspired.",
+                "love": "Loss of hope in love. Feeling disconnected from partner.",
+                "career": "Lack of inspiration at work. Feeling your work lacks meaning.",
+                "finance": "Financial discouragement. Feeling hopeless about money."
+            },
+            "element": "Air",
+            "astrology": {
+                "planet": "Uranus",
+                "sign": "Aquarius",
+                "decan": null,
+                "dates": "January 20 - February 18",
+                "elemental_dignity": null
+            },
+            "yes_no": {
+                "upright": "yes",
+                "reversed": "no",
+                "summary": "Yes: hope with a reason behind it"
+            },
+            "traditional_notes": "A great, radiant star of eight rays, surrounded by seven lesser stars--also of eight rays. The female figure in the foreground is entirely naked. Her left knee is on the land and her right foot upon the water. She pours Water of Life from two great ewers, irrigating sea and land. Behind her is rising ground and on the right a shrub or tree, whereon a bird alights. The figure expresses eternal youth and beauty. The star is l'étoile flamboyante, which appears in Masonic symbolism, but has been confused therein. That which the figure communicates to the living scene is the substance of the heavens and the elements. It has been said truly that the mottoes of this card are \"Waters of Life freely\" and \"Gifts of the Spirit.\"\nThe summary of several tawdry explanations says that it is a card of hope. On other planes it has been certified as immortality and interior light. For the majority of prepared minds, the figure will appear as the type of Truth unveiled, glorious in undying beauty, pouring on the waters of the soul some part and measure of her priceless possession. But she is in reality the Great Mother in the Kabalistic Sephira Binah, which is supernal Understanding, who communicates to the Sephiroth that are below in the measure that they can receive her influx.",
+            "image": "https://ik.imagekit.io/h3grqt0fh/images/17-TheStar.webp"
+        },
+        {
+            "id": 18,
+            "name": "The Moon",
+            "number": 18,
+            "arcana": "Major",
+            "suit": null,
+            "rank": null,
+            "keywords": [
+                "illusion",
+                "fear",
+                "uncertainty",
+                "subconscious",
+                "intuition"
+            ],
+            "upright": {
+                "meaning": "Illusion, fear, anxiety, subconscious, uncertainty. Things are not as they seem. Trust your intuition but beware of deception and delusion.",
+                "love": "Uncertainty in love. Hidden truths or deception. Trust your instincts.",
+                "career": "Workplace confusion. Hidden agendas or unclear job security.",
+                "finance": "Financial uncertainty. Hidden fees or unclear investment situations."
+            },
+            "reversed": {
+                "meaning": "Releasing fear, clarity emerging, understanding, overcoming anxiety.",
+                "love": "Truth coming to light in relationships. Releasing fears about love.",
+                "career": "Clarity emerging at work. Overcoming workplace anxiety.",
+                "finance": "Money fears subsiding. Clarity in financial matters."
+            },
+            "element": "Water",
+            "astrology": {
+                "planet": "Neptune",
+                "sign": "Pisces",
+                "decan": null,
+                "dates": "February 19 - March 20",
+                "elemental_dignity": null
+            },
+            "yes_no": {
+                "upright": "no",
+                "reversed": "yes",
+                "summary": "No for now: nothing here is what it looks like"
+            },
+            "traditional_notes": "The distinction between this card and some of the conventional types is that the moon is increasing on what is called the side of mercy, to the right of the observer. It has sixteen chief and sixteen secondary rays. The card represents life of the imagination apart from life of the spirit. The path between the towers is the issue into the unknown. The dog and wolf are the fears of the natural mind in the presence of that place of exit, when there is only reflected light to guide it.\nThe last reference is a key to another form of symbolism. The intellectual light is a reflection and beyond it is the unknown mystery which it cannot shew forth. It illuminates our animal nature, types of which are represented below--the dog, the wolf and that which comes up out of the deeps, the nameless and hideous tendency which is lower than the savage beast. It strives to attain manifestation, symbolized by crawling from the abyss of water to the land, but as a rule it sinks back whence it came. The face of the mind directs a calm gaze upon the unrest below; the dew of thought falls; the message is: Peace, be still; and it may be that there shall come a calm upon the animal nature, while the abyss beneath shall cease from giving up a form.",
+            "image": "https://ik.imagekit.io/h3grqt0fh/images/18-TheMoon.webp"
+        },
+        {
+            "id": 19,
+            "name": "The Sun",
+            "number": 19,
+            "arcana": "Major",
+            "suit": null,
+            "rank": null,
+            "keywords": [
+                "joy",
+                "success",
+                "vitality",
+                "celebration",
+                "confidence"
+            ],
+            "upright": {
+                "meaning": "Joy, success, vitality, celebration, confidence, achievement. The Sun is one of the most positive cards — happiness, success, and fulfillment await.",
+                "love": "Joyful relationship. Celebration of love. Confidence in partnership.",
+                "career": "Career success and recognition. Achieving goals with confidence.",
+                "finance": "Financial success and prosperity. Abundant energy."
+            },
+            "reversed": {
+                "meaning": "Temporary setback, lack of joy, clouded optimism, negativity.",
+                "love": "Relationship happiness blocked. Inner child wounds affecting love.",
+                "career": "Career disappointment. Success delayed but not denied.",
+                "finance": "Temporary financial setback. Optimism returning."
+            },
+            "element": "Fire",
+            "astrology": {
+                "planet": "Sun",
+                "sign": "Leo",
+                "decan": null,
+                "dates": null,
+                "elemental_dignity": null
+            },
+            "yes_no": {
+                "upright": "yes",
+                "reversed": "no",
+                "summary": "Yes: the clearest yes in the deck"
+            },
+            "traditional_notes": "The naked child mounted on a white horse and displaying a red standard has been mentioned already as the better symbolism connected with this card. It is the destiny of the Supernatural East and the great and holy light which goes before the endless procession of humanity, coming out from the walled garden of the sensitive life and passing on the journey home. The card signifies, therefore, the transit from the manifest light of this world, represented by the glorious sun of earth, to the light of the world to come, which goes before aspiration and is typified by the heart of a child.\nBut the last allusion is again the key to a different form or aspect of the symbolism. The sun is that of consciousness in the spirit - the direct as the antithesis of the reflected light. The characteristic type of humanity has become a little child therein--a child in the sense of simplicity and innocence in the sense of wisdom. In that simplicity, he bears the seal of Nature and of Art; in that innocence, he signifies the restored world. When the self-knowing spirit has dawned in the consciousness above the natural mind, that mind in its renewal leads forth the animal nature in a state of perfect conformity.",
+            "image": "https://ik.imagekit.io/h3grqt0fh/images/19-TheSun.webp"
+        },
+        {
+            "id": 20,
+            "name": "Judgement",
+            "number": 20,
+            "arcana": "Major",
+            "suit": null,
+            "rank": null,
+            "keywords": [
+                "judgement",
+                "rebirth",
+                "inner calling",
+                "accountability",
+                "absolution"
+            ],
+            "upright": {
+                "meaning": "Judgement, rebirth, inner calling, absolution, evaluation. A moment of reckoning — be honest with yourself and answer your inner calling.",
+                "love": "Relationship evaluation. Renewal of vows or recommitting to love.",
+                "career": "Career calling. A major evaluation of professional direction.",
+                "finance": "Financial judgment. Reviewing past money decisions and making better choices."
+            },
+            "reversed": {
+                "meaning": "Self-doubt, harsh self-judgment, refusing to learn from past, ignoring calling.",
+                "love": "Holding onto past relationship guilt. Refusing to forgive yourself or partner.",
+                "career": "Ignoring your true career calling. Fear of change.",
+                "finance": "Repeating the same money mistakes. Self-sabotage."
+            },
+            "element": "Fire",
+            "astrology": {
+                "planet": "Pluto",
+                "sign": "Scorpio",
+                "decan": null,
+                "dates": null,
+                "elemental_dignity": null
+            },
+            "yes_no": {
+                "upright": "yes",
+                "reversed": "no",
+                "summary": "Yes: a call you already know how to answer"
+            },
+            "traditional_notes": "I have said that this symbol is essentially invariable in all Tarot sets, or at least the variations do not alter its character. The great angel is here encompassed by clouds, but he blows his bannered trumpet, and the cross as usual is displayed on the banner. The dead are rising from their tombs--a woman on the right, a man on the left hand, and between them their child, whose back is turned. But in this card there are more than three who are restored, and it has been thought worth while to make this variation as illustrating the insufficiency of current explanations. It should be noted that all the figures are as one in the wonder, adoration and ecstasy expressed by their attitudes. It is the card which registers the accomplishment of the great work of transformation in answer to the summons of the Supernal--which summons is heard and answered from within.\nHerein is the intimation of a significance which cannot well be carried further in the present place. What is that within us which does sound a trumpet and all that is lower in our nature rises in response--almost in a moment, almost in the twinkling of an eye? Let the card continue to depict, for those who can see no further, the Last judgment and the resurrection in the natural body; but let those who have inward eyes look and discover therewith. They will understand that it has been called truly in the past a card of eternal life, and for this reason it may be compared with that which passes under the name of Temperance.",
+            "image": "https://ik.imagekit.io/h3grqt0fh/images/20-Judgement.webp"
+        },
+        {
+            "id": 21,
+            "name": "The World",
+            "number": 21,
+            "arcana": "Major",
+            "suit": null,
+            "rank": null,
+            "keywords": [
+                "completion",
+                "accomplishment",
+                "fulfillment",
+                "wholeness",
+                "travel"
+            ],
+            "upright": {
+                "meaning": "Completion, accomplishment, fulfillment, wholeness, integration. A major cycle ends successfully. You've reached your goal — celebrate and prepare for the next journey.",
+                "love": "Soulmate energy. Complete and fulfilling partnership. Relationship milestone.",
+                "career": "Major career achievement. Project completion. Global recognition.",
+                "finance": "Financial completion. Goals achieved. Cycle of prosperity closing successfully."
+            },
+            "reversed": {
+                "meaning": "Incompletion, delays, stagnation, shortcuts, lack of closure.",
+                "love": "Relationship not ready for commitment. Delays in partnership goals.",
+                "career": "Stalled career progress. Project not reaching completion.",
+                "finance": "Delayed financial goals. Incomplete financial plans."
+            },
+            "element": "Earth",
+            "astrology": {
+                "planet": "Saturn",
+                "sign": "Capricorn/Aquarius",
+                "decan": null,
+                "dates": null,
+                "elemental_dignity": null
+            },
+            "yes_no": {
+                "upright": "yes",
+                "reversed": "no",
+                "summary": "Yes: completion, success and the circle closing"
+            },
+            "traditional_notes": "As this final message of the Major Trumps is unchanged--and indeed unchangeable--in respect of its design, it has been partly described already regarding its deeper sense. It represents also the perfection and end of the Cosmos, the secret which is within it, the rapture of the universe when it understands itself in God. It is further the state of the soul in the consciousness of Divine Vision, reflected from the self-knowing spirit. But these meanings are without prejudice to that which I have said concerning it on the material side.\nIt has more than one message on the macrocosmic side and is, for example, the state of the restored world when the law of manifestation shall have been carried to the highest degree of natural perfection. But it is perhaps more especially a story of the past, referring to that day when all was declared to be good, when the morning stars sang together and all the Sons of God shouted for joy. One of the worst explanations concerning it is that the figure symbolizes the Magus when he has reached the highest degree of initiation; another account says that it represents the absolute, which is ridiculous. The figure has been said to stand for Truth, which is, however, more properly allocated to the seventeenth card. Lastly, it has been called the Crown of the Magi.",
+            "image": "https://ik.imagekit.io/h3grqt0fh/images/21-TheWorld.webp"
+        },
+        {
+            "id": 22,
+            "name": "Ace of Wands",
+            "number": "Ace",
+            "arcana": "Minor",
+            "suit": "wands",
+            "rank": "ace",
+            "keywords": [
+                "new beginning",
+                "inspiration",
+                "creative spark",
+                "opportunity",
+                "potential"
+            ],
+            "upright": {
+                "meaning": "New creative spark, inspiration, fresh start, exciting opportunity. The Ace of Wands brings the fire of passion and the energy to start something new.",
+                "love": "New romantic spark. Exciting beginning or reigniting passion.",
+                "career": "New business idea, creative project, or career opportunity taking shape."
+            },
+            "reversed": {
+                "meaning": "Delays in starting, creative blocks, lack of motivation, missed opportunity.",
+                "love": "Romance that fizzles out. Lack of passion or delayed connection.",
+                "career": "Creative block or missed career opportunity. Idea without execution."
+            },
+            "element": "Fire",
+            "astrology": {
+                "planet": null,
+                "sign": null,
+                "decan": null,
+                "dates": null,
+                "elemental_dignity": null
+            },
+            "yes_no": {
+                "upright": "yes",
+                "reversed": "no",
+                "summary": "Yes: a new spark with real growth on it"
+            },
+            "traditional_notes": "A hand issuing from a cloud grasps a stout wand or club.",
+            "image": "https://ik.imagekit.io/h3grqt0fh/images/Wands01.webp"
+        },
+        {
+            "id": 23,
+            "name": "Two of Wands",
+            "number": "Two",
+            "arcana": "Minor",
+            "suit": "wands",
+            "rank": "two",
+            "keywords": [
+                "future planning",
+                "progress",
+                "decisions",
+                "discovery",
+                "ambition"
+            ],
+            "upright": {
+                "meaning": "Planning for the future, making decisions, discovery, leaving comfort zone. Your world is expanding and you must choose your path.",
+                "love": "Planning a future together. Decisions about relationship direction.",
+                "career": "Expanding business or career horizons. Planning next steps."
+            },
+            "reversed": {
+                "meaning": "Fear of change, poor planning, lack of foresight, indecision.",
+                "love": "Relationship uncertainty. Fear of committing to future plans.",
+                "career": "Lack of career planning. Fear of expanding horizons."
+            },
+            "element": "Fire",
+            "astrology": {
+                "planet": "Mars",
+                "sign": "Aries",
+                "decan": 1,
+                "dates": "March 21-30",
+                "elemental_dignity": null
+            },
+            "yes_no": {
+                "upright": "yes",
+                "reversed": "no",
+                "summary": "Yes, once you stop surveying and choose a direction"
+            },
+            "traditional_notes": "A tall man looks from a battlemented roof over sea and shore; he holds a globe in his right hand, while a staff in his left rests on the battlement; another is fixed in a ring. The Rose and Cross and Lily should be noticed on the left side.",
+            "image": "https://ik.imagekit.io/h3grqt0fh/images/Wands02.webp"
+        },
+        {
+            "id": 24,
+            "name": "Three of Wands",
+            "number": "Three",
+            "arcana": "Minor",
+            "suit": "wands",
+            "rank": "three",
+            "keywords": [
+                "expansion",
+                "progress",
+                "foresight",
+                "exploration",
+                "growth"
+            ],
+            "upright": {
+                "meaning": "Expansion, progress, planning ahead, exploration. Your plans are gaining momentum — prepare for growth and new horizons.",
+                "love": "Long-distance relationship. Relationship expanding and progressing well.",
+                "career": "Business expansion. International opportunities. Progress on long-term plans."
+            },
+            "reversed": {
+                "meaning": "Obstacles to progress, delays, frustration, lack of direction.",
+                "love": "Delays in relationship progression. Frustration with pace.",
+                "career": "Obstacles in expansion plans. Delayed international projects."
+            },
+            "element": "Fire",
+            "astrology": {
+                "planet": "Sun",
+                "sign": "Aries",
+                "decan": 2,
+                "dates": "March 31 - April 10",
+                "elemental_dignity": null
+            },
+            "yes_no": {
+                "upright": "yes",
+                "reversed": "no",
+                "summary": "Yes: what you sent out is on its way back"
+            },
+            "traditional_notes": "A calm, stately personage, with his back turned, looking from a cliff's edge at ships passing over the sea. Three staves are planted in the ground, and he leans slightly on one of them.",
+            "image": "https://ik.imagekit.io/h3grqt0fh/images/Wands03.webp"
+        },
+        {
+            "id": 25,
+            "name": "Four of Wands",
+            "number": "Four",
+            "arcana": "Minor",
+            "suit": "wands",
+            "rank": "four",
+            "keywords": [
+                "celebration",
+                "homecoming",
+                "harmony",
+                "community",
+                "stability"
+            ],
+            "upright": {
+                "meaning": "Celebration, homecoming, harmony, stability, joy. A milestone reached — time to gather with loved ones and celebrate your accomplishments.",
+                "love": "Engagement, marriage, or home together. Celebrating relationship milestones.",
+                "career": "Project completion celebration. Team harmony and workplace stability."
+            },
+            "reversed": {
+                "meaning": "Lack of harmony, canceled celebrations, feeling unwelcome, instability.",
+                "love": "Relationship tension. Canceled celebrations or home instability.",
+                "career": "Workplace discord. Team conflicts or canceled success celebrations."
+            },
+            "element": "Fire",
+            "astrology": {
+                "planet": "Venus",
+                "sign": "Aries",
+                "decan": 3,
+                "dates": "April 11-20",
+                "elemental_dignity": null
+            },
+            "yes_no": {
+                "upright": "yes",
+                "reversed": "no",
+                "summary": "Yes: celebration, stability and a place to come home to"
+            },
+            "traditional_notes": "From the four great staves planted in the foreground there is a great garland suspended; two female figures uplift nosegays; at their side is a bridge over a moat, leading to an old manorial house.",
+            "image": "https://ik.imagekit.io/h3grqt0fh/images/Wands04.webp"
+        },
+        {
+            "id": 26,
+            "name": "Five of Wands",
+            "number": "Five",
+            "arcana": "Minor",
+            "suit": "wands",
+            "rank": "five",
+            "keywords": [
+                "competition",
+                "conflict",
+                "tension",
+                "rivalry",
+                "disagreement"
+            ],
+            "upright": {
+                "meaning": "Competition, conflict, rivalry, tension, disagreements. Healthy competition can push growth, but watch for unnecessary battles.",
+                "love": "Arguments and conflicts. Competitive energy in relationship.",
+                "career": "Workplace competition. Rivalry among colleagues. Disagreements."
+            },
+            "reversed": {
+                "meaning": "Avoiding conflict, cooperation, finding common ground, peacemaking.",
+                "love": "Moving past arguments. Conflict resolution.",
+                "career": "Collaboration replacing competition. End of workplace conflict."
+            },
+            "element": "Fire",
+            "astrology": {
+                "planet": "Saturn",
+                "sign": "Leo",
+                "decan": 1,
+                "dates": "July 22 - August 1",
+                "elemental_dignity": null
+            },
+            "yes_no": {
+                "upright": "no",
+                "reversed": "yes",
+                "summary": "No: too many hands on the wand, no agreed direction"
+            },
+            "traditional_notes": "A posse of youths, who are brandishing staves, as if in sport or strife. It is mimic warfare.",
+            "image": "https://ik.imagekit.io/h3grqt0fh/images/Wands05.webp"
+        },
+        {
+            "id": 27,
+            "name": "Six of Wands",
+            "number": "Six",
+            "arcana": "Minor",
+            "suit": "wands",
+            "rank": "six",
+            "keywords": [
+                "victory",
+                "recognition",
+                "achievement",
+                "public success",
+                "praise"
+            ],
+            "upright": {
+                "meaning": "Victory, recognition, praise, public success, confidence. Your hard work pays off and others acknowledge your achievements.",
+                "love": "Relationship recognized and celebrated. Public declarations of love.",
+                "career": "Recognition at work. Promotion or achievement acknowledged by others."
+            },
+            "reversed": {
+                "meaning": "Lack of recognition, ego, fall from grace, failure, arrogance.",
+                "love": "Seeking external validation in relationship. Ego issues.",
+                "career": "Recognition denied or not getting credit. Ego deflation."
+            },
+            "element": "Fire",
+            "astrology": {
+                "planet": "Jupiter",
+                "sign": "Leo",
+                "decan": 2,
+                "dates": "August 2-11",
+                "elemental_dignity": null
+            },
+            "yes_no": {
+                "upright": "yes",
+                "reversed": "no",
+                "summary": "Yes: a win, and a win other people can see"
+            },
+            "traditional_notes": "A laurelled horseman bears one staff adorned with a laurel crown; footmen with staves are at his side.",
+            "image": "https://ik.imagekit.io/h3grqt0fh/images/Wands06.webp"
+        },
+        {
+            "id": 28,
+            "name": "Seven of Wands",
+            "number": "Seven",
+            "arcana": "Minor",
+            "suit": "wands",
+            "rank": "seven",
+            "keywords": [
+                "defense",
+                "standing ground",
+                "perseverance",
+                "challenge",
+                "protection"
+            ],
+            "upright": {
+                "meaning": "Defending your position, standing your ground, perseverance. You face opposition but have the strength and conviction to hold your position.",
+                "love": "Defending the relationship against outside influence. Protecting boundaries.",
+                "career": "Standing your ground at work. Defending your ideas."
+            },
+            "reversed": {
+                "meaning": "Giving up, overwhelmed, losing ground, feeling defensive.",
+                "love": "Feeling defensive in relationship. Overwhelmed by challenges.",
+                "career": "Losing your position at work. Overwhelmed by opposition."
+            },
+            "element": "Fire",
+            "astrology": {
+                "planet": "Mars",
+                "sign": "Leo",
+                "decan": 3,
+                "dates": "August 12-22",
+                "elemental_dignity": null
+            },
+            "yes_no": {
+                "upright": "yes",
+                "reversed": "no",
+                "summary": "Yes, if you hold your ground; the high ground is yours"
+            },
+            "traditional_notes": "A young man on a craggy eminence brandishing a staff; six other staves are raised towards him from below.",
+            "image": "https://ik.imagekit.io/h3grqt0fh/images/Wands07.webp"
+        },
+        {
+            "id": 29,
+            "name": "Eight of Wands",
+            "number": "Eight",
+            "arcana": "Minor",
+            "suit": "wands",
+            "rank": "eight",
+            "keywords": [
+                "speed",
+                "movement",
+                "progress",
+                "action",
+                "rapid change"
+            ],
+            "upright": {
+                "meaning": "Speed, rapid progress, action, momentum, swift change. Things are moving fast — stay focused and ride the momentum.",
+                "love": "Relationship moving quickly. Messages arriving. Exciting pace.",
+                "career": "Fast-paced work progress. Multiple projects moving at once."
+            },
+            "reversed": {
+                "meaning": "Delays, slowdown, frustration, lack of momentum, stagnation.",
+                "love": "Slow replies or communication delays. Relationship stalling.",
+                "career": "Project delays. Work momentum slowing."
+            },
+            "element": "Fire",
+            "astrology": {
+                "planet": "Mercury",
+                "sign": "Sagittarius",
+                "decan": 1,
+                "dates": "November 23 - December 2",
+                "elemental_dignity": null
+            },
+            "yes_no": {
+                "upright": "yes",
+                "reversed": "no",
+                "summary": "Yes, and fast: things are already in motion"
+            },
+            "traditional_notes": "The card represents motion through the immovable-a flight of wands through an open country; but they draw to the term of their course. That which they signify is at hand; it may be even on the threshold.",
+            "image": "https://ik.imagekit.io/h3grqt0fh/images/Wands08.webp"
+        },
+        {
+            "id": 30,
+            "name": "Nine of Wands",
+            "number": "Nine",
+            "arcana": "Minor",
+            "suit": "wands",
+            "rank": "nine",
+            "keywords": [
+                "resilience",
+                "persistence",
+                "boundaries",
+                "last stand",
+                "fatigue"
+            ],
+            "upright": {
+                "meaning": "Resilience, persistence, guarding boundaries, last stand. You're almost there — don't give up even if you're tired. One final push.",
+                "love": "Protecting relationship boundaries. Persistence through challenges.",
+                "career": "Almost at the finish line. Fatigue from prolonged effort."
+            },
+            "reversed": {
+                "meaning": "Exhaustion, giving up, burnout, feeling defensive, paranoia.",
+                "love": "Relationship burnout. Feeling like giving up.",
+                "career": "Work burnout. Ready to quit before reaching the goal."
+            },
+            "element": "Fire",
+            "astrology": {
+                "planet": "Moon",
+                "sign": "Sagittarius",
+                "decan": 2,
+                "dates": "December 3-12",
+                "elemental_dignity": null
+            },
+            "yes_no": {
+                "upright": "yes",
+                "reversed": "no",
+                "summary": "Yes, nearly there: one more stand and it holds"
+            },
+            "traditional_notes": "The figure leans upon his staff and has an expectant look, as if awaiting an enemy. Behind are eight other staves--erect, in orderly disposition, like a palisade.",
+            "image": "https://ik.imagekit.io/h3grqt0fh/images/Wands09.webp"
+        },
+        {
+            "id": 31,
+            "name": "Ten of Wands",
+            "number": "Ten",
+            "arcana": "Minor",
+            "suit": "wands",
+            "rank": "ten",
+            "keywords": [
+                "burden",
+                "responsibility",
+                "hard work",
+                "overload",
+                "stress"
+            ],
+            "upright": {
+                "meaning": "Burden, overload, heavy responsibility, hard work. You're carrying too much — it's time to delegate or ask for help.",
+                "love": "Relationship feeling like a burden. Carrying too much alone.",
+                "career": "Work overload. Too many responsibilities. Burnout warning."
+            },
+            "reversed": {
+                "meaning": "Release, delegation, lightening the load, setting down burdens.",
+                "love": "Sharing relationship responsibilities. Lightening load.",
+                "career": "Delegating tasks. Reducing workload. Learning to say no."
+            },
+            "element": "Fire",
+            "astrology": {
+                "planet": "Saturn",
+                "sign": "Sagittarius",
+                "decan": 3,
+                "dates": "December 13-21",
+                "elemental_dignity": null
+            },
+            "yes_no": {
+                "upright": "no",
+                "reversed": "yes",
+                "summary": "No: the load is too heavy to carry as it is"
+            },
+            "traditional_notes": "A man oppressed by the weight of the ten staves which he is carrying.",
+            "image": "https://ik.imagekit.io/h3grqt0fh/images/Wands10.webp"
+        },
+        {
+            "id": 32,
+            "name": "Page of Wands",
+            "number": "Page",
+            "arcana": "Minor",
+            "suit": "wands",
+            "rank": "page",
+            "keywords": [
+                "enthusiasm",
+                "exploration",
+                "new ideas",
+                "curiosity",
+                "free spirit"
+            ],
+            "upright": {
+                "meaning": "Enthusiasm, exploration, new ideas, creative spark, youthful energy. A fresh perspective and passion for something new.",
+                "love": "Playful romance. A new crush or exciting flirtation.",
+                "career": "New project or idea. Exploring creative career options."
+            },
+            "reversed": {
+                "meaning": "Lack of direction, setbacks, immaturity, insecurity.",
+                "love": "Immature approach to love. Crush fading. Lack of follow-through.",
+                "career": "Creative block. Project idea not taking off."
+            },
+            "element": "Fire",
+            "astrology": {
+                "planet": null,
+                "sign": null,
+                "decan": null,
+                "dates": null,
+                "elemental_dignity": "Earth of Fire"
+            },
+            "yes_no": {
+                "upright": "yes",
+                "reversed": "no",
+                "summary": "Yes: good news, a new spark, an eager start"
+            },
+            "traditional_notes": "Against a landscape of mounds and pyramids, a young man stands in the act of proclamation. He is unknown but faithful, and his tidings are strange.",
+            "image": "https://ik.imagekit.io/h3grqt0fh/images/Wands11.webp"
+        },
+        {
+            "id": 33,
+            "name": "Knight of Wands",
+            "number": "Knight",
+            "arcana": "Minor",
+            "suit": "wands",
+            "rank": "knight",
+            "keywords": [
+                "adventure",
+                "impulsiveness",
+                "energy",
+                "passion",
+                "bold action"
+            ],
+            "upright": {
+                "meaning": "Adventure, action, impulsiveness, passion, bold moves. Charging toward your goals with fiery energy — but check before you leap.",
+                "love": "Bold romantic pursuit. Exciting but potentially short-lived passion.",
+                "career": "Starting a venture with enthusiasm. Fast action."
+            },
+            "reversed": {
+                "meaning": "Recklessness, impulsiveness, burnout, scattered energy.",
+                "love": "Moving too fast in romance. Reckless relationship decisions.",
+                "career": "Hasty business decisions. Burnout from over-committing."
+            },
+            "element": "Fire",
+            "astrology": {
+                "planet": null,
+                "sign": null,
+                "decan": null,
+                "dates": null,
+                "elemental_dignity": "Fire of Fire"
+            },
+            "yes_no": {
+                "upright": "yes",
+                "reversed": "no",
+                "summary": "Yes, at full speed; aim before you charge"
+            },
+            "traditional_notes": "He is shewn as if upon a journey, armed with a short wand, and although mailed is not on a warlike errand. He is passing mounds or pyramids. The motion of the horse is a key to the character of its rider, and suggests the precipitate mood, or things connected therewith.",
+            "image": "https://ik.imagekit.io/h3grqt0fh/images/Wands12.webp"
+        },
+        {
+            "id": 34,
+            "name": "Queen of Wands",
+            "number": "Queen",
+            "arcana": "Minor",
+            "suit": "wands",
+            "rank": "queen",
+            "keywords": [
+                "confidence",
+                "determination",
+                "warmth",
+                "charisma",
+                "boldness"
+            ],
+            "upright": {
+                "meaning": "Confidence, charisma, warmth, boldness, creative leadership. Own your power with grace and inspire others through your passionate spirit.",
+                "love": "Confident passionate partner. Warm charismatic love.",
+                "career": "Creative leadership. Inspiring others with vision."
+            },
+            "reversed": {
+                "meaning": "Jealousy, insecurity, selfishness, demanding, temperamental.",
+                "love": "Jealous partner. Relationship insecurity. Temper issues.",
+                "career": "Creative burnout. Demanding leader. Selfish behavior."
+            },
+            "element": "Fire",
+            "astrology": {
+                "planet": null,
+                "sign": null,
+                "decan": null,
+                "dates": null,
+                "elemental_dignity": "Water of Fire"
+            },
+            "yes_no": {
+                "upright": "yes",
+                "reversed": "no",
+                "summary": "Yes: confidence attracts the result"
+            },
+            "traditional_notes": "The Wands throughout this suit are always in leaf, as it is a suit of life and animation. Emotionally and otherwise, the Queen's personality corresponds to that of the King, but is more magnetic.",
+            "image": "https://ik.imagekit.io/h3grqt0fh/images/Wands13.webp"
+        },
+        {
+            "id": 35,
+            "name": "King of Wands",
+            "number": "King",
+            "arcana": "Minor",
+            "suit": "wands",
+            "rank": "king",
+            "keywords": [
+                "leadership",
+                "vision",
+                "entrepreneurship",
+                "honor",
+                "bold decision"
+            ],
+            "upright": {
+                "meaning": "Natural-born leader, visionary, entrepreneur, bold decision-maker. The King of Wands leads with confidence, vision, and integrity.",
+                "love": "Bold confident partner. Leadership in relationship.",
+                "career": "Entrepreneurial vision. CEO energy. Leading with confidence."
+            },
+            "reversed": {
+                "meaning": "Arrogance, ruthlessness, unrealistic expectations, tyranny.",
+                "love": "Domineering partner. Relationship ruled by ego.",
+                "career": "Overbearing leadership. Unrealistic business expectations."
+            },
+            "element": "Fire",
+            "astrology": {
+                "planet": null,
+                "sign": null,
+                "decan": null,
+                "dates": null,
+                "elemental_dignity": "Air of Fire"
+            },
+            "yes_no": {
+                "upright": "yes",
+                "reversed": "no",
+                "summary": "Yes, with leadership and a long view"
+            },
+            "traditional_notes": "The physical and emotional nature to which this card is attributed is dark, ardent, lithe, animated, impassioned, noble. The King uplifts a flowering wand, and wears, like his three correspondences in the remaining suits, what is called a cap of maintenance beneath his crown. He connects with the symbol of the lion, which is emblazoned on the back of his throne.",
+            "image": "https://ik.imagekit.io/h3grqt0fh/images/Wands14.webp"
+        },
+        {
+            "id": 36,
+            "name": "Ace of Cups",
+            "number": "Ace",
+            "arcana": "Minor",
+            "suit": "cups",
+            "rank": "ace",
+            "keywords": [
+                "new love",
+                "emotional new beginning",
+                "intuition",
+                "compassion",
+                "overflowing feelings"
+            ],
+            "upright": {
+                "meaning": "New love, emotional awakening, compassion, overflowing feelings. The Ace of Cups opens the heart to receive and give love freely.",
+                "love": "New relationship, deepening emotional connection, falling in love.",
+                "career": "Work you're passionate about. Creative inspiration. Emotional fulfillment at work."
+            },
+            "reversed": {
+                "meaning": "Emotional emptiness, blocked feelings, repressed emotions, creative block.",
+                "love": "Emotional unavailability. Blocked feelings. Love not flowing.",
+                "career": "Work lacking emotional fulfillment. Creative block."
+            },
+            "element": "Water",
+            "astrology": {
+                "planet": null,
+                "sign": null,
+                "decan": null,
+                "dates": null,
+                "elemental_dignity": null
+            },
+            "yes_no": {
+                "upright": "yes",
+                "reversed": "no",
+                "summary": "Yes: a new feeling, offered freely"
+            },
+            "traditional_notes": "The waters are beneath, and thereon are water-lilies; the hand issues from the cloud, holding in its palm the cup, from which four streams are pouring; a dove, bearing in its bill a cross-marked Host, descends to place the Wafer in the Cup; the dew of water is falling on all sides. It is an intimation of that which may lie behind the Lesser Arcana.",
+            "image": "https://ik.imagekit.io/h3grqt0fh/images/Cups01.webp"
+        },
+        {
+            "id": 37,
+            "name": "Two of Cups",
+            "number": "Two",
+            "arcana": "Minor",
+            "suit": "cups",
+            "rank": "two",
+            "keywords": [
+                "partnership",
+                "connection",
+                "mutual attraction",
+                "unity",
+                "love"
+            ],
+            "upright": {
+                "meaning": "Partnership, mutual attraction, connection, unity, balanced love. A beautiful bond forms between two people who see each other clearly.",
+                "love": "Deep mutual connection. Soulmate energy. Partnership forming.",
+                "career": "Business partnership. Meaningful collaboration."
+            },
+            "reversed": {
+                "meaning": "Imbalance, broken connection, separation, distrust, breakup.",
+                "love": "Breakup, separation, or relationship imbalance.",
+                "career": "Broken business partnership. Failed collaboration."
+            },
+            "element": "Water",
+            "astrology": {
+                "planet": "Venus",
+                "sign": "Cancer",
+                "decan": 1,
+                "dates": "June 21 - July 1",
+                "elemental_dignity": null
+            },
+            "yes_no": {
+                "upright": "yes",
+                "reversed": "no",
+                "summary": "Yes: mutual, matched and meant to be shared"
+            },
+            "traditional_notes": "A youth and maiden are pledging one another, and above their cups rises the Caduceus of Hermes, between the great wings of which there appears a lion's head. It is a variant of a sign which is found in a few old examples of this card. Some curious emblematical meanings are attached to it, but they do not concern us in this place.",
+            "image": "https://ik.imagekit.io/h3grqt0fh/images/Cups02.webp"
+        },
+        {
+            "id": 38,
+            "name": "Three of Cups",
+            "number": "Three",
+            "arcana": "Minor",
+            "suit": "cups",
+            "rank": "three",
+            "keywords": [
+                "celebration",
+                "friendship",
+                "community",
+                "joy",
+                "socializing"
+            ],
+            "upright": {
+                "meaning": "Celebration, friendship, community, joy, social gatherings. Good times with friends and loved ones — celebrate the bonds that nourish you.",
+                "love": "Joyful social connection. Good times with partner and friends.",
+                "career": "Team celebration. Collaborative success. Positive work culture."
+            },
+            "reversed": {
+                "meaning": "Overindulgence, gossip, exclusion, social drama, loneliness.",
+                "love": "Social drama affecting relationship. Overindulgence.",
+                "career": "Office gossip. Exclusion from team activities."
+            },
+            "element": "Water",
+            "astrology": {
+                "planet": "Mercury",
+                "sign": "Cancer",
+                "decan": 2,
+                "dates": "July 2-11",
+                "elemental_dignity": null
+            },
+            "yes_no": {
+                "upright": "yes",
+                "reversed": "no",
+                "summary": "Yes: celebration, friends and good news shared"
+            },
+            "traditional_notes": "Maidens in a garden-ground with cups uplifted, as if pledging one another.",
+            "image": "https://ik.imagekit.io/h3grqt0fh/images/Cups03.webp"
+        },
+        {
+            "id": 39,
+            "name": "Four of Cups",
+            "number": "Four",
+            "arcana": "Minor",
+            "suit": "cups",
+            "rank": "four",
+            "keywords": [
+                "apathy",
+                "contemplation",
+                "discontent",
+                "meditation",
+                "boredom"
+            ],
+            "upright": {
+                "meaning": "Apathy, contemplation, discontent, boredom. What's being offered isn't satisfying. Look inward to understand what you truly need.",
+                "love": "Apathy in relationship. Taking partner for granted.",
+                "career": "Boredom at work. Dissatisfied with current position."
+            },
+            "reversed": {
+                "meaning": "New perspective, acceptance, renewal, seizing opportunity.",
+                "love": "Renewed interest in relationship. Noticing what you had.",
+                "career": "New opportunity noticed. Fresh perspective on work."
+            },
+            "element": "Water",
+            "astrology": {
+                "planet": "Moon",
+                "sign": "Cancer",
+                "decan": 3,
+                "dates": "July 12-21",
+                "elemental_dignity": null
+            },
+            "yes_no": {
+                "upright": "no",
+                "reversed": "yes",
+                "summary": "No for now: the offer is there and you are not looking at it"
+            },
+            "traditional_notes": "A young man is seated under a tree and contemplates three cups set on the grass before him; an arm issuing from a cloud offers him another cup. His expression notwithstanding is one of discontent with his environment.",
+            "image": "https://ik.imagekit.io/h3grqt0fh/images/Cups04.webp"
+        },
+        {
+            "id": 40,
+            "name": "Five of Cups",
+            "number": "Five",
+            "arcana": "Minor",
+            "suit": "cups",
+            "rank": "five",
+            "keywords": [
+                "loss",
+                "grief",
+                "regret",
+                "disappointment",
+                "mourning"
+            ],
+            "upright": {
+                "meaning": "Loss, grief, regret, disappointment, focusing on what's lost. It's okay to grieve, but don't miss what remains — two cups are still standing.",
+                "love": "Heartbreak, loss, or regret in love. Grieving a relationship.",
+                "career": "Career disappointment. Loss of a business opportunity."
+            },
+            "reversed": {
+                "meaning": "Acceptance, moving on, finding peace, forgiveness.",
+                "love": "Healing after heartbreak. Acceptance and moving forward.",
+                "career": "Recovery from career setback. Finding new direction."
+            },
+            "element": "Water",
+            "astrology": {
+                "planet": "Mars",
+                "sign": "Scorpio",
+                "decan": 1,
+                "dates": "October 23 - November 1",
+                "elemental_dignity": null
+            },
+            "yes_no": {
+                "upright": "no",
+                "reversed": "yes",
+                "summary": "No: grief is in charge, with two cups still standing"
+            },
+            "traditional_notes": "A dark, cloaked figure, looking sideways at three prone cups two others stand upright behind him; a bridge is in the background, leading to a small keep or holding. Divanatory Meanings: It is a card of loss, but something remains over; three have been taken, but two are left; it is a card of inheritance, patrimony, transmission, but not corresponding to expectations; with some interpreters it is a card of marriage, but not without bitterness or frustration. Reversed: News, alliances, affinity, consanguinity, ancestry, return, false projects",
+            "image": "https://ik.imagekit.io/h3grqt0fh/images/Cups05.webp"
+        },
+        {
+            "id": 41,
+            "name": "Six of Cups",
+            "number": "Six",
+            "arcana": "Minor",
+            "suit": "cups",
+            "rank": "six",
+            "keywords": [
+                "nostalgia",
+                "childhood",
+                "innocence",
+                "happy memories",
+                "reunion"
+            ],
+            "upright": {
+                "meaning": "Nostalgia, childhood memories, innocence, happy reunions. Looking back with warmth — but remember to live in the present.",
+                "love": "Reunion with past love. Nostalgic romance. Pure innocent love.",
+                "career": "Returning to a familiar field. Mentorship or teaching."
+            },
+            "reversed": {
+                "meaning": "Living in the past, stuck in memories, unable to move forward.",
+                "love": "Holding onto past relationships. Unable to move forward.",
+                "career": "Stuck in old ways. Resisting career evolution."
+            },
+            "element": "Water",
+            "astrology": {
+                "planet": "Sun",
+                "sign": "Scorpio",
+                "decan": 2,
+                "dates": "November 2-12",
+                "elemental_dignity": null
+            },
+            "yes_no": {
+                "upright": "yes",
+                "reversed": "no",
+                "summary": "Yes: kindness, familiarity and something from the past returning"
+            },
+            "traditional_notes": "Children in an old garden, their cups filled with flowers.",
+            "image": "https://ik.imagekit.io/h3grqt0fh/images/Cups06.webp"
+        },
+        {
+            "id": 42,
+            "name": "Seven of Cups",
+            "number": "Seven",
+            "arcana": "Minor",
+            "suit": "cups",
+            "rank": "seven",
+            "keywords": [
+                "choices",
+                "illusions",
+                "fantasy",
+                "options",
+                "confusion"
+            ],
+            "upright": {
+                "meaning": "Choices, illusions, fantasies, many options, wishful thinking. So many possibilities but not all are real — separate dreams from delusions.",
+                "love": "Many romantic options. Idealizing a partner. Daydreaming.",
+                "career": "Career crossroads. Too many opportunities causing confusion."
+            },
+            "reversed": {
+                "meaning": "Clarity, prioritization, making decisions, focused direction.",
+                "love": "Seeing relationship clearly. Choosing one path.",
+                "career": "Focused career direction. Prioritizing opportunities."
+            },
+            "element": "Water",
+            "astrology": {
+                "planet": "Venus",
+                "sign": "Scorpio",
+                "decan": 3,
+                "dates": "November 13-22",
+                "elemental_dignity": null
+            },
+            "yes_no": {
+                "upright": "no",
+                "reversed": "yes",
+                "summary": "No: too many options and none of them chosen"
+            },
+            "traditional_notes": "Strange chalices of vision, but the images are more especially those of the fantastic spirit.",
+            "image": "https://ik.imagekit.io/h3grqt0fh/images/Cups07.webp"
+        },
+        {
+            "id": 43,
+            "name": "Eight of Cups",
+            "number": "Eight",
+            "arcana": "Minor",
+            "suit": "cups",
+            "rank": "eight",
+            "keywords": [
+                "walking away",
+                "disillusionment",
+                "search for truth",
+                "transition"
+            ],
+            "upright": {
+                "meaning": "Walking away, disillusionment, leaving behind what no longer serves you. Courageously moving on in search of deeper meaning.",
+                "love": "Walking away from unfulfilling relationship. Emotional departure.",
+                "career": "Leaving a job that no longer fulfills you. Seeking purpose."
+            },
+            "reversed": {
+                "meaning": "Fear of leaving, aimless wandering, avoidance, stagnation.",
+                "love": "Staying in an empty relationship. Fear of being alone.",
+                "career": "Too afraid to quit. Avoidance of necessary career change."
+            },
+            "element": "Water",
+            "astrology": {
+                "planet": "Saturn",
+                "sign": "Pisces",
+                "decan": 1,
+                "dates": "February 19-28",
+                "elemental_dignity": null
+            },
+            "yes_no": {
+                "upright": "no",
+                "reversed": "yes",
+                "summary": "No: the honest answer is to walk away"
+            },
+            "traditional_notes": "A man of dejected aspect is deserting the cups of his felicity, enterprise, undertaking or previous concern.",
+            "image": "https://ik.imagekit.io/h3grqt0fh/images/Cups08.webp"
+        },
+        {
+            "id": 44,
+            "name": "Nine of Cups",
+            "number": "Nine",
+            "arcana": "Minor",
+            "suit": "cups",
+            "rank": "nine",
+            "keywords": [
+                "wish fulfilled",
+                "contentment",
+                "satisfaction",
+                "gratitude",
+                "dreams coming true"
+            ],
+            "upright": {
+                "meaning": "Wish fulfillment, contentment, satisfaction, gratitude. The wish card — your dreams are manifesting. Enjoy this moment of abundance.",
+                "love": "Relationship wishes coming true. Deep satisfaction with partner.",
+                "career": "Career goals achieved. Professional satisfaction."
+            },
+            "reversed": {
+                "meaning": "Lack of fulfillment, dissatisfaction, ungratefulness, empty wishes.",
+                "love": "Unfulfilled relationship expectations. Dissatisfaction.",
+                "career": "Career disappointment despite achievement."
+            },
+            "element": "Water",
+            "astrology": {
+                "planet": "Jupiter",
+                "sign": "Pisces",
+                "decan": 2,
+                "dates": "March 1-10",
+                "elemental_dignity": null
+            },
+            "yes_no": {
+                "upright": "yes",
+                "reversed": "no",
+                "summary": "Yes: the wish card, and the wish is granted"
+            },
+            "traditional_notes": "A goodly personage has feasted to his heart's content, and abundant refreshment of wine is on the arched counter behind him, seeming to indicate that the future is also assured. The picture offers the material side only, but there are other aspects.",
+            "image": "https://ik.imagekit.io/h3grqt0fh/images/Cups09.webp"
+        },
+        {
+            "id": 45,
+            "name": "Ten of Cups",
+            "number": "Ten",
+            "arcana": "Minor",
+            "suit": "cups",
+            "rank": "ten",
+            "keywords": [
+                "divine love",
+                "emotional fulfillment",
+                "happy family",
+                "harmony",
+                "joy"
+            ],
+            "upright": {
+                "meaning": "Divine love, emotional fulfillment, happy family, inner peace, complete joy. The ultimate card of emotional happiness and loving connections.",
+                "love": "Soulmate relationship. Deep family harmony. Lasting love.",
+                "career": "Work-life balance. Career that supports family happiness."
+            },
+            "reversed": {
+                "meaning": "Broken family, disharmony, unfulfilled dreams, superficial happiness.",
+                "love": "Family issues affecting relationship. Unfulfilled love dreams.",
+                "career": "Work damaging family life. Unfulfilling career."
+            },
+            "element": "Water",
+            "astrology": {
+                "planet": "Mars",
+                "sign": "Pisces",
+                "decan": 3,
+                "dates": "March 11-20",
+                "elemental_dignity": null
+            },
+            "yes_no": {
+                "upright": "yes",
+                "reversed": "no",
+                "summary": "Yes: lasting happiness, family and a home that holds"
+            },
+            "traditional_notes": "Appearance of Cups in a rainbow; it is contemplated in wonder and ecstasy by a man and woman below, evidently husband and wife. His right arm is about her; his left is raised upward; she raises her right arm. The two children dancing near them have not observed the prodigy but are happy after their own manner. There is a home-scene beyond.",
+            "image": "https://ik.imagekit.io/h3grqt0fh/images/Cups10.webp"
+        },
+        {
+            "id": 46,
+            "name": "Page of Cups",
+            "number": "Page",
+            "arcana": "Minor",
+            "suit": "cups",
+            "rank": "page",
+            "keywords": [
+                "intuition",
+                "creativity",
+                "new feelings",
+                "dreamer",
+                "imaginative"
+            ],
+            "upright": {
+                "meaning": "Intuitive messages, creative inspiration, new feelings, dreamy energy. Your inner child is speaking — listen with an open heart.",
+                "love": "New romantic feeling. Creative expression of love.",
+                "career": "Creative inspiration. Intuitive business idea."
+            },
+            "reversed": {
+                "meaning": "Creative block, emotional immaturity, insecurity, dreaminess.",
+                "love": "Emotional immaturity in love. Daydreaming over action.",
+                "career": "Impractical ideas. Creative blocks."
+            },
+            "element": "Water",
+            "astrology": {
+                "planet": null,
+                "sign": null,
+                "decan": null,
+                "dates": null,
+                "elemental_dignity": "Earth of Water"
+            },
+            "yes_no": {
+                "upright": "yes",
+                "reversed": "no",
+                "summary": "Yes: a gentle surprise, a message, a feeling spoken"
+            },
+            "traditional_notes": "A fair, pleasing, somewhat effeminate page, of studious and intent aspect, contemplates a fish rising from a cup to look at him. It is the pictures of the mind taking form.",
+            "image": "https://ik.imagekit.io/h3grqt0fh/images/Cups11.webp"
+        },
+        {
+            "id": 47,
+            "name": "Knight of Cups",
+            "number": "Knight",
+            "arcana": "Minor",
+            "suit": "cups",
+            "rank": "knight",
+            "keywords": [
+                "romance",
+                "charm",
+                "proposal",
+                "following dreams",
+                "invitation"
+            ],
+            "upright": {
+                "meaning": "Romance, charm, proposal, following your heart. A heartfelt invitation or creative pursuit arrives — follow your passion.",
+                "love": "Romantic proposal. Grand romantic gesture. Charming partner.",
+                "career": "Creative pursuit. Following artistic passion."
+            },
+            "reversed": {
+                "meaning": "Jealousy, moodiness, unrealistic expectations, disappointment.",
+                "love": "Jealous partner. Overblown romantic expectations.",
+                "career": "Unrealistic creative projects. Emotional work drama."
+            },
+            "element": "Water",
+            "astrology": {
+                "planet": null,
+                "sign": null,
+                "decan": null,
+                "dates": null,
+                "elemental_dignity": "Fire of Water"
+            },
+            "yes_no": {
+                "upright": "yes",
+                "reversed": "no",
+                "summary": "Yes: an offer made from the heart, arriving slowly"
+            },
+            "traditional_notes": "Graceful, but not warlike; riding quietly, wearing a winged helmet, referring to those higher graces of the imagination which sometimes characterize this card. He too is a dreamer, but the images of the side of sense haunt him in his vision.",
+            "image": "https://ik.imagekit.io/h3grqt0fh/images/Cups12.webp"
+        },
+        {
+            "id": 48,
+            "name": "Queen of Cups",
+            "number": "Queen",
+            "arcana": "Minor",
+            "suit": "cups",
+            "rank": "queen",
+            "keywords": [
+                "compassion",
+                "emotional depth",
+                "intuition",
+                "nurturing",
+                "empathy"
+            ],
+            "upright": {
+                "meaning": "Compassion, emotional depth, intuition, nurturing, psychic awareness. The Queen of Cups leads with her heart and deep emotional intelligence.",
+                "love": "Deeply intuitive partner. Emotionally nurturing relationship.",
+                "career": "Caring leadership. Working with empathy and compassion."
+            },
+            "reversed": {
+                "meaning": "Emotional manipulation, codependency, martyrdom, overwhelmed.",
+                "love": "Emotional manipulation in relationship. Codependency.",
+                "career": "Taking on others' emotional burdens. Burnout from giving."
+            },
+            "element": "Water",
+            "astrology": {
+                "planet": null,
+                "sign": null,
+                "decan": null,
+                "dates": null,
+                "elemental_dignity": "Water of Water"
+            },
+            "yes_no": {
+                "upright": "yes",
+                "reversed": "no",
+                "summary": "Yes: kindness and intuition lead to the right result"
+            },
+            "traditional_notes": "Beautiful, fair, dreamy--as one who sees visions in a cup. This is, however, only one of her aspects; she sees, but she also acts, and her activity feeds her dream.",
+            "image": "https://ik.imagekit.io/h3grqt0fh/images/Cups13.webp"
+        },
+        {
+            "id": 49,
+            "name": "King of Cups",
+            "number": "King",
+            "arcana": "Minor",
+            "suit": "cups",
+            "rank": "king",
+            "keywords": [
+                "emotional maturity",
+                "calm",
+                "wisdom",
+                "compassionate leader",
+                "balance"
+            ],
+            "upright": {
+                "meaning": "Emotional maturity, calm leadership, wisdom, diplomacy. The King of Cups masters his emotions without suppressing them.",
+                "love": "Emotionally balanced partner. Calm mature relationship.",
+                "career": "Wise compassionate leader. Mastery of creative field."
+            },
+            "reversed": {
+                "meaning": "Emotional repression, mood swings, manipulation, volatile.",
+                "love": "Emotionally unavailable. Suppressed feelings in relationship.",
+                "career": "Outbursts at work. Manipulative leadership."
+            },
+            "element": "Water",
+            "astrology": {
+                "planet": null,
+                "sign": null,
+                "decan": null,
+                "dates": null,
+                "elemental_dignity": "Air of Water"
+            },
+            "yes_no": {
+                "upright": "yes",
+                "reversed": "no",
+                "summary": "Yes, through calm and composure; the sea is rough and the throne is steady"
+            },
+            "traditional_notes": "He holds a short sceptre in his left hand and a great cup in his right; his throne is set upon the sea; on one side a ship is riding and on the other a dolphin is leaping. The implicit is that the Sign of the Cup naturally refers to water, which appears in all the court cards.",
+            "image": "https://ik.imagekit.io/h3grqt0fh/images/Cups14.webp"
+        },
+        {
+            "id": 50,
+            "name": "Ace of Swords",
+            "number": "Ace",
+            "arcana": "Minor",
+            "suit": "swords",
+            "rank": "ace",
+            "keywords": [
+                "clarity",
+                "truth",
+                "breakthrough",
+                "new idea",
+                "mental clarity"
+            ],
+            "upright": {
+                "meaning": "Mental clarity, breakthrough idea, truth revealed, decisive action. A powerful moment of insight that cuts through confusion.",
+                "love": "Clear communication in relationship. Truth revealed. Honest new start.",
+                "career": "Breakthrough idea. Major insight. Winning strategy."
+            },
+            "reversed": {
+                "meaning": "Confusion, misinformation, unclear thinking, clouded judgement.",
+                "love": "Miscommunication. Confusion in relationship.",
+                "career": "Bad idea. Poor judgement. Misinformation."
+            },
+            "element": "Air",
+            "astrology": {
+                "planet": null,
+                "sign": null,
+                "decan": null,
+                "dates": null,
+                "elemental_dignity": null
+            },
+            "yes_no": {
+                "upright": "yes",
+                "reversed": "no",
+                "summary": "Yes: clarity cuts through, and the truth favours you"
+            },
+            "traditional_notes": "A hand issues from a cloud, grasping a sword, the point of which is encircled by a crown.",
+            "image": "https://ik.imagekit.io/h3grqt0fh/images/Swords01.webp"
+        },
+        {
+            "id": 51,
+            "name": "Two of Swords",
+            "number": "Two",
+            "arcana": "Minor",
+            "suit": "swords",
+            "rank": "two",
+            "keywords": [
+                "difficult decision",
+                "stalemate",
+                "blocked emotions",
+                "avoidance"
+            ],
+            "upright": {
+                "meaning": "Difficult decision, stalemate, blocked emotions, choosing between two options. You know the answer — remove the blindfold and see clearly.",
+                "love": "Indecision in love. Avoiding relationship conversation.",
+                "career": "Career crossroads. Difficult choice between options."
+            },
+            "reversed": {
+                "meaning": "Stuck indecision, releasing denial, information overload.",
+                "love": "Making a decision about relationship. Truth emerging.",
+                "career": "Breaking career stalemate. Decision being forced."
+            },
+            "element": "Air",
+            "astrology": {
+                "planet": "Moon",
+                "sign": "Libra",
+                "decan": 1,
+                "dates": "September 23 - October 2",
+                "elemental_dignity": null
+            },
+            "yes_no": {
+                "upright": "no",
+                "reversed": "yes",
+                "summary": "No: a stalemate held in place by a blindfold"
+            },
+            "traditional_notes": "A hoodwinked female figure balances two swords upon her shoulders.",
+            "image": "https://ik.imagekit.io/h3grqt0fh/images/Swords02.webp"
+        },
+        {
+            "id": 52,
+            "name": "Three of Swords",
+            "number": "Three",
+            "arcana": "Minor",
+            "suit": "swords",
+            "rank": "three",
+            "keywords": [
+                "heartbreak",
+                "sorrow",
+                "grief",
+                "betrayal",
+                "painful truth"
+            ],
+            "upright": {
+                "meaning": "Heartbreak, sorrow, grief, betrayal, painful truth. A piercing emotional wound — the pain is real, but it's also the beginning of healing.",
+                "love": "Heartbreak, breakup, betrayal. Sharp emotional pain.",
+                "career": "Workplace betrayal. Painful layoff or rejection."
+            },
+            "reversed": {
+                "meaning": "Recovery from heartbreak, healing, releasing pain, forgiveness.",
+                "love": "Healing after breakup. Letting go of pain.",
+                "career": "Recovery from career setback. Emotional healing."
+            },
+            "element": "Air",
+            "astrology": {
+                "planet": "Saturn",
+                "sign": "Libra",
+                "decan": 2,
+                "dates": "October 3-12",
+                "elemental_dignity": null
+            },
+            "yes_no": {
+                "upright": "no",
+                "reversed": "yes",
+                "summary": "No: heartbreak is the subject, and healing is the sequel"
+            },
+            "traditional_notes": "Three swords piercing a heart; cloud and rain behind.",
+            "image": "https://ik.imagekit.io/h3grqt0fh/images/Swords03.webp"
+        },
+        {
+            "id": 53,
+            "name": "Four of Swords",
+            "number": "Four",
+            "arcana": "Minor",
+            "suit": "swords",
+            "rank": "four",
+            "keywords": [
+                "rest",
+                "recovery",
+                "meditation",
+                "contemplation",
+                "retreat"
+            ],
+            "upright": {
+                "meaning": "Rest, recovery, meditation, mental pause. Your mind needs a break — step back, recharge, and restore your energy before moving forward.",
+                "love": "Relationship pause. Taking space to reflect.",
+                "career": "Work break or sabbatical. Mental health recovery."
+            },
+            "reversed": {
+                "meaning": "Restlessness, burnout, unable to rest, resisting recovery.",
+                "love": "Unable to pause relationship conflict. Mental exhaustion.",
+                "career": "Work burnout. Refusing to take needed break."
+            },
+            "element": "Air",
+            "astrology": {
+                "planet": "Jupiter",
+                "sign": "Libra",
+                "decan": 3,
+                "dates": "October 13-22",
+                "elemental_dignity": null
+            },
+            "yes_no": {
+                "upright": "no",
+                "reversed": "yes",
+                "summary": "No for now: rest first, then the answer"
+            },
+            "traditional_notes": "The effigy of a knight in the attitude of prayer, at full length upon his tomb.",
+            "image": "https://ik.imagekit.io/h3grqt0fh/images/Swords04.webp"
+        },
+        {
+            "id": 54,
+            "name": "Five of Swords",
+            "number": "Five",
+            "arcana": "Minor",
+            "suit": "swords",
+            "rank": "five",
+            "keywords": [
+                "conflict",
+                "defeat",
+                "loss",
+                "tension",
+                "win at all costs"
+            ],
+            "upright": {
+                "meaning": "Conflict, defeat, tension, win at all costs. You may win the battle but lose the war. Consider whether this fight is worth it.",
+                "love": "Arguments with lasting damage. Winning the fight but hurting the relationship.",
+                "career": "Workplace conflict. Winning a battle but losing respect."
+            },
+            "reversed": {
+                "meaning": "Reconciliation, moving past conflict, forgiveness, peace.",
+                "love": "Making peace after argument. Reconciliation.",
+                "career": "Workplace peace after conflict. Putting grudges aside."
+            },
+            "element": "Air",
+            "astrology": {
+                "planet": "Venus",
+                "sign": "Aquarius",
+                "decan": 1,
+                "dates": "January 20-29",
+                "elemental_dignity": null
+            },
+            "yes_no": {
+                "upright": "no",
+                "reversed": "yes",
+                "summary": "No: a win that costs more than it is worth"
+            },
+            "traditional_notes": "A disdainful man looks after two retreating and dejected figures. Their swords lie upon the ground. He carries two others on his left shoulder, and a third sword is in his right hand, point to earth. He is the master in possession of the field.",
+            "image": "https://ik.imagekit.io/h3grqt0fh/images/Swords05.webp"
+        },
+        {
+            "id": 55,
+            "name": "Six of Swords",
+            "number": "Six",
+            "arcana": "Minor",
+            "suit": "swords",
+            "rank": "six",
+            "keywords": [
+                "transition",
+                "moving on",
+                "leaving behind",
+                "journey",
+                "healing"
+            ],
+            "upright": {
+                "meaning": "Transition, moving on, leaving behind troubled waters, journey toward peace. You're carrying wounds but moving toward calmer waters.",
+                "love": "Moving on from relationship. Healing transition.",
+                "career": "Career transition. Moving to a better environment."
+            },
+            "reversed": {
+                "meaning": "Resistance to change, unresolved past, avoiding transition.",
+                "love": "Unable to let go of past relationship. Stuck.",
+                "career": "Resisting necessary career change. Stuck in toxic work."
+            },
+            "element": "Air",
+            "astrology": {
+                "planet": "Mercury",
+                "sign": "Aquarius",
+                "decan": 2,
+                "dates": "January 30 - February 8",
+                "elemental_dignity": null
+            },
+            "yes_no": {
+                "upright": "yes",
+                "reversed": "no",
+                "summary": "Yes: a quiet crossing to calmer water"
+            },
+            "traditional_notes": "A ferryman carrying passengers in his punt to the further shore. The course is smooth, and seeing that the freight is light, it may be noted that the work is not beyond his strength.",
+            "image": "https://ik.imagekit.io/h3grqt0fh/images/Swords06.webp"
+        },
+        {
+            "id": 56,
+            "name": "Seven of Swords",
+            "number": "Seven",
+            "arcana": "Minor",
+            "suit": "swords",
+            "rank": "seven",
+            "keywords": [
+                "deception",
+                "strategy",
+                "stealth",
+                "trickery",
+                "getting away with something"
+            ],
+            "upright": {
+                "meaning": "Deception, strategy, stealth, cunning. Be strategic but check your integrity. Someone may not be telling the whole truth.",
+                "love": "Deception or betrayal. Keeping secrets in relationship.",
+                "career": "Office politics. Sneaky behavior or strategic advantage."
+            },
+            "reversed": {
+                "meaning": "Coming clean, confession, honesty restored.",
+                "love": "Secrets revealed. Confession. Restoring honesty.",
+                "career": "Getting caught. Confession of wrongdoing."
+            },
+            "element": "Air",
+            "astrology": {
+                "planet": "Moon",
+                "sign": "Aquarius",
+                "decan": 3,
+                "dates": "February 9-18",
+                "elemental_dignity": null
+            },
+            "yes_no": {
+                "upright": "no",
+                "reversed": "yes",
+                "summary": "No: something is being taken or hidden"
+            },
+            "traditional_notes": "A man in the act of carrying away five swords rapidly; the two others of the card remain stuck in the ground. A camp is close at hand.",
+            "image": "https://ik.imagekit.io/h3grqt0fh/images/Swords07.webp"
+        },
+        {
+            "id": 57,
+            "name": "Eight of Swords",
+            "number": "Eight",
+            "arcana": "Minor",
+            "suit": "swords",
+            "rank": "eight",
+            "keywords": [
+                "feeling trapped",
+                "self-imposed restriction",
+                "negative thoughts",
+                "victim mentality"
+            ],
+            "upright": {
+                "meaning": "Feeling trapped, self-imposed restrictions, negative thought patterns. The prison is in your mind — the bindings are loose enough to escape.",
+                "love": "Feeling trapped in relationship. Negative thought patterns.",
+                "career": "Feeling stuck at work. Mental blocks about career."
+            },
+            "reversed": {
+                "meaning": "Liberation, new perspective, releasing self-limiting beliefs.",
+                "love": "Freeing yourself from relationship anxiety.",
+                "career": "New perspective on career. Breaking mental blocks."
+            },
+            "element": "Air",
+            "astrology": {
+                "planet": "Jupiter",
+                "sign": "Gemini",
+                "decan": 1,
+                "dates": "May 21-31",
+                "elemental_dignity": null
+            },
+            "yes_no": {
+                "upright": "no",
+                "reversed": "yes",
+                "summary": "No for now: bound at the arms, blindfolded, and free to walk"
+            },
+            "traditional_notes": "A woman, bound and hoodwinked, with the swords of the card about her. Yet it is rather a card of temporary durance than of irretrievable bondage.",
+            "image": "https://ik.imagekit.io/h3grqt0fh/images/Swords08.webp"
+        },
+        {
+            "id": 58,
+            "name": "Nine of Swords",
+            "number": "Nine",
+            "arcana": "Minor",
+            "suit": "swords",
+            "rank": "nine",
+            "keywords": [
+                "anxiety",
+                "worry",
+                "fear",
+                "nightmare",
+                "overthinking"
+            ],
+            "upright": {
+                "meaning": "Anxiety, worry, fear, nightmares, overthinking. Your mind creates worst-case scenarios — things are rarely as bad as your fears suggest.",
+                "love": "Relationship anxiety. Fear of losing partner.",
+                "career": "Workplace anxiety. Fear of failure or criticism."
+            },
+            "reversed": {
+                "meaning": "Releasing worry, hope emerging, seeking help, overcoming fear.",
+                "love": "Overcoming relationship anxiety. Seeking support.",
+                "career": "Workplace anxiety subsiding. Reaching out for help."
+            },
+            "element": "Air",
+            "astrology": {
+                "planet": "Mars",
+                "sign": "Gemini",
+                "decan": 2,
+                "dates": "June 1-10",
+                "elemental_dignity": null
+            },
+            "yes_no": {
+                "upright": "no",
+                "reversed": "yes",
+                "summary": "No: the fear is real, the thing feared mostly is not"
+            },
+            "traditional_notes": "One seated on her couch in lamentation, with the swords over her. She is as one who knows no sorrow which is like unto hers. It is a card of utter desolation.",
+            "image": "https://ik.imagekit.io/h3grqt0fh/images/Swords09.webp"
+        },
+        {
+            "id": 59,
+            "name": "Ten of Swords",
+            "number": "Ten",
+            "arcana": "Minor",
+            "suit": "swords",
+            "rank": "ten",
+            "keywords": [
+                "rock bottom",
+                "ending",
+                "painful conclusion",
+                "backstabbing",
+                "crisis"
+            ],
+            "upright": {
+                "meaning": "Rock bottom, painful ending, betrayal, crisis. The darkest moment just before dawn — things cannot get worse, only better from here.",
+                "love": "Relationship end. Painful breakup. Rock bottom reached.",
+                "career": "Job loss or complete career crisis. Lowest point."
+            },
+            "reversed": {
+                "meaning": "Recovery, lessons learned, improvement, survival.",
+                "love": "Healing after breakup. Rebuilding after loss.",
+                "career": "Recovery from career crisis. Phoenix rising."
+            },
+            "element": "Air",
+            "astrology": {
+                "planet": "Sun",
+                "sign": "Gemini",
+                "decan": 3,
+                "dates": "June 11-20",
+                "elemental_dignity": null
+            },
+            "yes_no": {
+                "upright": "no",
+                "reversed": "yes",
+                "summary": "No: it is over, and the dawn behind it is real"
+            },
+            "traditional_notes": "A prostrate figure, pierced by all the swords belonging to the card.",
+            "image": "https://ik.imagekit.io/h3grqt0fh/images/Swords10.webp"
+        },
+        {
+            "id": 60,
+            "name": "Page of Swords",
+            "number": "Page",
+            "arcana": "Minor",
+            "suit": "swords",
+            "rank": "page",
+            "keywords": [
+                "curiosity",
+                "new ideas",
+                "mental agility",
+                "communication",
+                "intellectual pursuit"
+            ],
+            "upright": {
+                "meaning": "Curiosity, new ideas, mental agility, thirst for knowledge. A sharp mind eager to learn and communicate new discoveries.",
+                "love": "Intellectual connection. Curious about new relationship.",
+                "career": "Learning a new skill. Research. Starting a study."
+            },
+            "reversed": {
+                "meaning": "Gossip, careless communication, scattered thoughts, cynicism.",
+                "love": "Gossip in relationship. Hasty words.",
+                "career": "Spreading rumors. Careless communication."
+            },
+            "element": "Air",
+            "astrology": {
+                "planet": null,
+                "sign": null,
+                "decan": null,
+                "dates": null,
+                "elemental_dignity": "Earth of Air"
+            },
+            "yes_no": {
+                "upright": "yes",
+                "reversed": "no",
+                "summary": "Yes: curiosity, a message and sharp new information"
+            },
+            "traditional_notes": "A lithe, active figure holds a sword upright in both hands, while in the act of swift walking. He is passing over rugged land, and about his way the clouds are collocated wildly. He is alert and lithe, looking this way and that, as if an expected enemy might appear at any moment.",
+            "image": "https://ik.imagekit.io/h3grqt0fh/images/Swords11.webp"
+        },
+        {
+            "id": 61,
+            "name": "Knight of Swords",
+            "number": "Knight",
+            "arcana": "Minor",
+            "suit": "swords",
+            "rank": "knight",
+            "keywords": [
+                "action",
+                "speed",
+                "ambition",
+                "determination",
+                "drive"
+            ],
+            "upright": {
+                "meaning": "Bold action, speed, ambition, charging ahead. Move with purpose and determination but don't let speed compromise your direction.",
+                "love": "Direct approach to love. Moving quickly. Clear intentions.",
+                "career": "Charging toward career goals. Fast decision-making."
+            },
+            "reversed": {
+                "meaning": "Recklessness, burnout, scattering energy, aggression.",
+                "love": "Moving too fast. Aggressive pursuit. Burnout.",
+                "career": "Hasty career moves. Burnout from pushing too hard."
+            },
+            "element": "Air",
+            "astrology": {
+                "planet": null,
+                "sign": null,
+                "decan": null,
+                "dates": null,
+                "elemental_dignity": "Fire of Air"
+            },
+            "yes_no": {
+                "upright": "yes",
+                "reversed": "no",
+                "summary": "Yes, fast and blunt; mind what the charge knocks over"
+            },
+            "traditional_notes": "He is riding in full course, as if scattering his enemies. In the design he is really a prototypical hero of romantic chivalry. He might almost be Galahad, whose sword is swift and sure because he is clean of heart.",
+            "image": "https://ik.imagekit.io/h3grqt0fh/images/Swords12.webp"
+        },
+        {
+            "id": 62,
+            "name": "Queen of Swords",
+            "number": "Queen",
+            "arcana": "Minor",
+            "suit": "swords",
+            "rank": "queen",
+            "keywords": [
+                "clear thinking",
+                "direct communication",
+                "independence",
+                "wisdom",
+                "honesty"
+            ],
+            "upright": {
+                "meaning": "Clear thinking, direct communication, independence, truth-teller. The Queen of Swords sees through illusions and speaks the truth with clarity.",
+                "love": "Honest direct partner. Independence in relationship.",
+                "career": "Clear-headed leadership. Fair but firm management."
+            },
+            "reversed": {
+                "meaning": "Coldness, bitterness, harsh judgement, overly critical.",
+                "love": "Emotional coldness. Overly critical of partner.",
+                "career": "Harsh leadership. Cutting criticism. Bitter attitude."
+            },
+            "element": "Air",
+            "astrology": {
+                "planet": null,
+                "sign": null,
+                "decan": null,
+                "dates": null,
+                "elemental_dignity": "Water of Air"
+            },
+            "yes_no": {
+                "upright": "yes",
+                "reversed": "no",
+                "summary": "Yes, on honest terms: clear eyes, clear words"
+            },
+            "traditional_notes": "Her right hand raises the weapon vertically and the hilt rests on an arm of her royal chair the left hand is extended, the arm raised her countenance is severe but chastened; it suggests familiarity with sorrow. It does not represent mercy, and, her sword notwithstanding, she is scarcely a symbol of power.",
+            "image": "https://ik.imagekit.io/h3grqt0fh/images/Swords13.webp"
+        },
+        {
+            "id": 63,
+            "name": "King of Swords",
+            "number": "King",
+            "arcana": "Minor",
+            "suit": "swords",
+            "rank": "king",
+            "keywords": [
+                "truth",
+                "authority",
+                "ethics",
+                "mental clarity",
+                "justice"
+            ],
+            "upright": {
+                "meaning": "Truth, authority, ethical leadership, mental clarity, justice. Fair-minded leader who values truth and intellectual integrity above all.",
+                "love": "Truth-focused partnership. Relationship based on honesty.",
+                "career": "Ethical leadership. Authority figure with integrity."
+            },
+            "reversed": {
+                "meaning": "Abuse of power, manipulation, harshness, cold logic.",
+                "love": "Cold analytical approach to love. Manipulation.",
+                "career": "Abuse of authority. Tyrannical leadership."
+            },
+            "element": "Air",
+            "astrology": {
+                "planet": null,
+                "sign": null,
+                "decan": null,
+                "dates": null,
+                "elemental_dignity": "Air of Air"
+            },
+            "yes_no": {
+                "upright": "yes",
+                "reversed": "no",
+                "summary": "Yes, by logic and authority: the ruling is sound"
+            },
+            "traditional_notes": "He sits in judgment, holding the unsheathed sign of his suit. He recalls, of course, the conventional Symbol of justice in the Trumps Major, and he may represent this virtue, but he is rather the power of life and death, in virtue of his office.",
+            "image": "https://ik.imagekit.io/h3grqt0fh/images/Swords14.webp"
+        },
+        {
+            "id": 64,
+            "name": "Ace of Pentacles",
+            "number": "Ace",
+            "arcana": "Minor",
+            "suit": "pentacles",
+            "rank": "ace",
+            "keywords": [
+                "new financial opportunity",
+                "prosperity",
+                "seed money",
+                "new job",
+                "abundance"
+            ],
+            "upright": {
+                "meaning": "New financial opportunity, prosperity, seed money, new job, material beginning. A solid foundation for building wealth and security.",
+                "love": "Building a stable relationship. Practical love foundation.",
+                "career": "New job offer. Business opportunity. Starting a venture."
+            },
+            "reversed": {
+                "meaning": "Missed opportunity, financial loss, instability, poor planning.",
+                "love": "Instability in relationship foundations.",
+                "career": "Missed job opportunity. Financial setback."
+            },
+            "element": "Earth",
+            "astrology": {
+                "planet": null,
+                "sign": null,
+                "decan": null,
+                "dates": null,
+                "elemental_dignity": null
+            },
+            "yes_no": {
+                "upright": "yes",
+                "reversed": "no",
+                "summary": "Yes: a solid opportunity, offered and real"
+            },
+            "traditional_notes": "A hand--issuing, as usual, from a cloud--holds up a pentacle.",
+            "image": "https://ik.imagekit.io/h3grqt0fh/images/Pentacles01.webp"
+        },
+        {
+            "id": 65,
+            "name": "Two of Pentacles",
+            "number": "Two",
+            "arcana": "Minor",
+            "suit": "pentacles",
+            "rank": "two",
+            "keywords": [
+                "balance",
+                "juggling",
+                "adaptability",
+                "priorities",
+                "managing resources"
+            ],
+            "upright": {
+                "meaning": "Juggling priorities, balance, adaptability, managing resources. Life requires flexibility — keep the balls in the air without dropping what matters.",
+                "love": "Balancing relationship and other priorities. Busy love life.",
+                "career": "Juggling multiple projects. Freelance balance."
+            },
+            "reversed": {
+                "meaning": "Overwhelm, imbalance, dropping balls, financial disorganization.",
+                "love": "Overwhelmed by balancing love and life.",
+                "career": "Too many projects. Financial disorganization."
+            },
+            "element": "Earth",
+            "astrology": {
+                "planet": "Jupiter",
+                "sign": "Capricorn",
+                "decan": 1,
+                "dates": "December 22-30",
+                "elemental_dignity": null
+            },
+            "yes_no": {
+                "upright": "yes",
+                "reversed": "no",
+                "summary": "Yes, if you can keep both in the air"
+            },
+            "traditional_notes": "A young man, in the act of dancing, has a pentacle in either hand, and they are joined by that endless cord which is like the number 8 reversed.",
+            "image": "https://ik.imagekit.io/h3grqt0fh/images/Pentacles02.webp"
+        },
+        {
+            "id": 66,
+            "name": "Three of Pentacles",
+            "number": "Three",
+            "arcana": "Minor",
+            "suit": "pentacles",
+            "rank": "three",
+            "keywords": [
+                "teamwork",
+                "collaboration",
+                "skill building",
+                "apprenticeship",
+                "quality work"
+            ],
+            "upright": {
+                "meaning": "Teamwork, collaboration, skilled work, apprenticeship. Great things are built together — share your skills and learn from others.",
+                "love": "Building relationship together. Teamwork in partnership.",
+                "career": "Collaborative project. Learning a trade. Skilled craftsmanship."
+            },
+            "reversed": {
+                "meaning": "Lack of teamwork, poor quality, disregard for skills, misalignment.",
+                "love": "Lack of teamwork in relationship. Misaligned goals.",
+                "career": "Poor collaboration. Substandard work."
+            },
+            "element": "Earth",
+            "astrology": {
+                "planet": "Mars",
+                "sign": "Capricorn",
+                "decan": 2,
+                "dates": "December 31 - January 9",
+                "elemental_dignity": null
+            },
+            "yes_no": {
+                "upright": "yes",
+                "reversed": "no",
+                "summary": "Yes, through teamwork and skill recognised"
+            },
+            "traditional_notes": "A sculptor at his work in a monastery. Compare the design which illustrates the Eight of Pentacles. The apprentice or amateur therein has received his reward and is now at work in earnest.",
+            "image": "https://ik.imagekit.io/h3grqt0fh/images/Pentacles03.webp"
+        },
+        {
+            "id": 67,
+            "name": "Four of Pentacles",
+            "number": "Four",
+            "arcana": "Minor",
+            "suit": "pentacles",
+            "rank": "four",
+            "keywords": [
+                "saving",
+                "security",
+                "conservation",
+                "hoarding",
+                "control"
+            ],
+            "upright": {
+                "meaning": "Financial security, saving, conservatism, holding tight. Security is important, but make sure your grip isn't preventing growth.",
+                "love": "Holding back in relationship. Fear of vulnerability.",
+                "career": "Saving money. Job security focus. Conservative approach."
+            },
+            "reversed": {
+                "meaning": "Greed, stinginess, over-spending, letting go of control.",
+                "love": "Possessiveness. Fear of losing partner.",
+                "career": "Financial recklessness. Uncontrolled spending."
+            },
+            "element": "Earth",
+            "astrology": {
+                "planet": "Sun",
+                "sign": "Capricorn",
+                "decan": 3,
+                "dates": "January 10-19",
+                "elemental_dignity": null
+            },
+            "yes_no": {
+                "upright": "no",
+                "reversed": "yes",
+                "summary": "No: holding on too tightly for anything to move"
+            },
+            "traditional_notes": "A crowned figure, having a pentacle over his crown, clasps another with hands and arms; two pentacles are under his feet. He holds to that which he has.",
+            "image": "https://ik.imagekit.io/h3grqt0fh/images/Pentacles04.webp"
+        },
+        {
+            "id": 68,
+            "name": "Five of Pentacles",
+            "number": "Five",
+            "arcana": "Minor",
+            "suit": "pentacles",
+            "rank": "five",
+            "keywords": [
+                "financial hardship",
+                "loss",
+                "isolation",
+                "insecurity",
+                "feeling left out"
+            ],
+            "upright": {
+                "meaning": "Financial hardship, loss, feeling left out in the cold. Hard times are temporary — look for help outside which you haven't noticed.",
+                "love": "Feeling unloved or unsupported. Relationship poverty.",
+                "career": "Financial struggles. Job loss. Feeling excluded."
+            },
+            "reversed": {
+                "meaning": "Recovery from hardship, finding support, spiritual abundance.",
+                "love": "Finding emotional support. Recovery from relationship loss.",
+                "career": "Financial improvement. Finding new work. Recovery."
+            },
+            "element": "Earth",
+            "astrology": {
+                "planet": "Mercury",
+                "sign": "Taurus",
+                "decan": 1,
+                "dates": "April 21-30",
+                "elemental_dignity": null
+            },
+            "yes_no": {
+                "upright": "no",
+                "reversed": "yes",
+                "summary": "No: hardship for now, with help nearby and unasked for"
+            },
+            "traditional_notes": "Two mendicants in a snow-storm pass a lighted casement.",
+            "image": "https://ik.imagekit.io/h3grqt0fh/images/Pentacles05.webp"
+        },
+        {
+            "id": 69,
+            "name": "Six of Pentacles",
+            "number": "Six",
+            "arcana": "Minor",
+            "suit": "pentacles",
+            "rank": "six",
+            "keywords": [
+                "generosity",
+                "giving",
+                "charity",
+                "sharing",
+                "balance of resources"
+            ],
+            "upright": {
+                "meaning": "Generosity, giving, receiving, charity, balance of resources. The flow of wealth is healthy when we give and receive in balance.",
+                "love": "Generous partner. Balanced give-and-take in relationship.",
+                "career": "Fair pay. Mentorship. Sharing wealth and knowledge."
+            },
+            "reversed": {
+                "meaning": "Strings attached, imbalance, inequality, one-sided generosity.",
+                "love": "Unequal giving in relationship. Charity with strings.",
+                "career": "Unfair wages. Power imbalance."
+            },
+            "element": "Earth",
+            "astrology": {
+                "planet": "Moon",
+                "sign": "Taurus",
+                "decan": 2,
+                "dates": "May 1-10",
+                "elemental_dignity": null
+            },
+            "yes_no": {
+                "upright": "yes",
+                "reversed": "no",
+                "summary": "Yes: generosity flows, and the scales stay fair"
+            },
+            "traditional_notes": "A person in the guise of a merchant weighs money in a pair of scales and distributes it to the needy and distressed. It is a testimony to his own success in life, as well as to his goodness of heart.",
+            "image": "https://ik.imagekit.io/h3grqt0fh/images/Pentacles06.webp"
+        },
+        {
+            "id": 70,
+            "name": "Seven of Pentacles",
+            "number": "Seven",
+            "arcana": "Minor",
+            "suit": "pentacles",
+            "rank": "seven",
+            "keywords": [
+                "patience",
+                "long-term investment",
+                "assessment",
+                "review",
+                "harvest evaluation"
+            ],
+            "upright": {
+                "meaning": "Patience, assessment, long-term investment review. You've planted seeds — now step back and evaluate whether your efforts are bearing fruit.",
+                "love": "Reviewing relationship investment. Patience with growth.",
+                "career": "Assessing business progress. Waiting for returns on investment."
+            },
+            "reversed": {
+                "meaning": "Wasted effort, poor investment, impatience, discouragement.",
+                "love": "Feeling relationship investment isn't paying off.",
+                "career": "Poor business decisions. Impatience with results."
+            },
+            "element": "Earth",
+            "astrology": {
+                "planet": "Saturn",
+                "sign": "Taurus",
+                "decan": 3,
+                "dates": "May 11-20",
+                "elemental_dignity": null
+            },
+            "yes_no": {
+                "upright": "yes",
+                "reversed": "no",
+                "summary": "Yes, in time: the crop is growing and not yet picked"
+            },
+            "traditional_notes": "A young man, leaning on his staff, looks intently at seven pentacles attached to a clump of greenery on his right; one would say that these were his treasures and that his heart was there.",
+            "image": "https://ik.imagekit.io/h3grqt0fh/images/Pentacles07.webp"
+        },
+        {
+            "id": 71,
+            "name": "Eight of Pentacles",
+            "number": "Eight",
+            "arcana": "Minor",
+            "suit": "pentacles",
+            "rank": "eight",
+            "keywords": [
+                "diligence",
+                "craftsmanship",
+                "skill development",
+                "mastery",
+                "hard work"
+            ],
+            "upright": {
+                "meaning": "Diligence, craftsmanship, dedicated practice, mastery through repetition. Focus on honing your craft — excellence comes from consistent effort.",
+                "love": "Working on relationship skills. Dedication to partnership.",
+                "career": "Learning a trade. Perfecting skills. Apprenticeship."
+            },
+            "reversed": {
+                "meaning": "Perfectionism, lack of motivation, shoddy work, cutting corners.",
+                "love": "Taking relationship for granted. Not putting in effort.",
+                "career": "Procrastination. Poor work quality."
+            },
+            "element": "Earth",
+            "astrology": {
+                "planet": "Sun",
+                "sign": "Virgo",
+                "decan": 1,
+                "dates": "August 23 - September 1",
+                "elemental_dignity": null
+            },
+            "yes_no": {
+                "upright": "yes",
+                "reversed": "no",
+                "summary": "Yes, through practice: skill is being built coin by coin"
+            },
+            "traditional_notes": "An artist in stone at his work, which he exhibits in the form of trophies.",
+            "image": "https://ik.imagekit.io/h3grqt0fh/images/Pentacles08.webp"
+        },
+        {
+            "id": 72,
+            "name": "Nine of Pentacles",
+            "number": "Nine",
+            "arcana": "Minor",
+            "suit": "pentacles",
+            "rank": "nine",
+            "keywords": [
+                "luxury",
+                "independence",
+                "financial success",
+                "self-sufficiency",
+                "elegance"
+            ],
+            "upright": {
+                "meaning": "Luxury, financial independence, self-sufficiency, elegance. Your hard work has earned you comfort and abundance — enjoy the fruits of your labor.",
+                "love": "Independent love. Secure enough to enjoy relationship.",
+                "career": "Financial independence. Career success. Enjoying rewards."
+            },
+            "reversed": {
+                "meaning": "Financial setbacks, over-reliance on others, false luxury.",
+                "love": "Relationship built on material needs rather than love.",
+                "career": "Living beyond means. Financial dependency."
+            },
+            "element": "Earth",
+            "astrology": {
+                "planet": "Venus",
+                "sign": "Virgo",
+                "decan": 2,
+                "dates": "September 2-11",
+                "elemental_dignity": null
+            },
+            "yes_no": {
+                "upright": "yes",
+                "reversed": "no",
+                "summary": "Yes: independence, comfort and the reward already earned"
+            },
+            "traditional_notes": "A woman, with a bird upon her wrist, stands amidst a great abundance of grapevines in the garden of a manorial house. It is a wide domain, suggesting plenty in all things. Possibly it is her own possession and testifies to material well-being.",
+            "image": "https://ik.imagekit.io/h3grqt0fh/images/Pentacles09.webp"
+        },
+        {
+            "id": 73,
+            "name": "Ten of Pentacles",
+            "number": "Ten",
+            "arcana": "Minor",
+            "suit": "pentacles",
+            "rank": "ten",
+            "keywords": [
+                "legacy",
+                "family wealth",
+                "inheritance",
+                "long-term success",
+                "tradition"
+            ],
+            "upright": {
+                "meaning": "Legacy, family wealth, long-term success, inheritance, tradition. Building something that lasts beyond yourself — wealth that spans generations.",
+                "love": "Family-focused relationship. Marriage with family blessing.",
+                "career": "Family business. Long-standing career success. Legacy."
+            },
+            "reversed": {
+                "meaning": "Family conflict over money, loss of inheritance, financial failure.",
+                "love": "Family drama affecting relationship. Inheritance conflict.",
+                "career": "Business failure. Losing family legacy."
+            },
+            "element": "Earth",
+            "astrology": {
+                "planet": "Mercury",
+                "sign": "Virgo",
+                "decan": 3,
+                "dates": "September 12-22",
+                "elemental_dignity": null
+            },
+            "yes_no": {
+                "upright": "yes",
+                "reversed": "no",
+                "summary": "Yes: lasting wealth, family and something that outlives you"
+            },
+            "traditional_notes": "A man and woman beneath an archway which gives entrance to a house and domain. They are accompanied by a child, who looks curiously at two dogs accosting an ancient personage seated in the foreground. The child's hand is on one of them.",
+            "image": "https://ik.imagekit.io/h3grqt0fh/images/Pentacles10.webp"
+        },
+        {
+            "id": 74,
+            "name": "Page of Pentacles",
+            "number": "Page",
+            "arcana": "Minor",
+            "suit": "pentacles",
+            "rank": "page",
+            "keywords": [
+                "ambition",
+                "learning",
+                "new skill",
+                "financial opportunity",
+                "practicality"
+            ],
+            "upright": {
+                "meaning": "Ambition, learning, new financial opportunity, practical step. Ready to learn and build — start with the first small step toward your goal.",
+                "love": "Practical approach to love. Building relationship step by step.",
+                "career": "Starting a new training. First step toward career goal."
+            },
+            "reversed": {
+                "meaning": "Lack of progress, procrastination, laziness, missed learning.",
+                "love": "Not putting effort into relationship. Lazy approach.",
+                "career": "Procrastination in learning. Missed opportunity."
+            },
+            "element": "Earth",
+            "astrology": {
+                "planet": null,
+                "sign": null,
+                "decan": null,
+                "dates": null,
+                "elemental_dignity": "Earth of Earth"
+            },
+            "yes_no": {
+                "upright": "yes",
+                "reversed": "no",
+                "summary": "Yes: a practical opportunity worth studying"
+            },
+            "traditional_notes": "A youthful figure, looking intently at the pentacle which hovers over his raised hands. He moves slowly, insensible of that which is about him.",
+            "image": "https://ik.imagekit.io/h3grqt0fh/images/Pentacles11.webp"
+        },
+        {
+            "id": 75,
+            "name": "Knight of Pentacles",
+            "number": "Knight",
+            "arcana": "Minor",
+            "suit": "pentacles",
+            "rank": "knight",
+            "keywords": [
+                "methodical",
+                "reliable",
+                "hardworking",
+                "consistent",
+                "dutiful"
+            ],
+            "upright": {
+                "meaning": "Methodical, reliable, hardworking, patient, duty-focused. Slow and steady wins the race — thorough effort leads to lasting results.",
+                "love": "Steady dependable partner. Patient love.",
+                "career": "Consistent work ethic. Methodical project management."
+            },
+            "reversed": {
+                "meaning": "Stubbornness, laziness, procrastination, boredom, stagnation.",
+                "love": "Boring relationship routine. Stubborn partner.",
+                "career": "Work stagnation. Stubborn refusal to change."
+            },
+            "element": "Earth",
+            "astrology": {
+                "planet": null,
+                "sign": null,
+                "decan": null,
+                "dates": null,
+                "elemental_dignity": "Fire of Earth"
+            },
+            "yes_no": {
+                "upright": "yes",
+                "reversed": "no",
+                "summary": "Yes, slowly and surely: the field gets ploughed"
+            },
+            "traditional_notes": "He rides a slow, enduring, heavy horse, to which his own aspect corresponds. He exhibits his symbol, but does not look therein.",
+            "image": "https://ik.imagekit.io/h3grqt0fh/images/Pentacles12.webp"
+        },
+        {
+            "id": 76,
+            "name": "Queen of Pentacles",
+            "number": "Queen",
+            "arcana": "Minor",
+            "suit": "pentacles",
+            "rank": "queen",
+            "keywords": [
+                "nurturing",
+                "practical",
+                "abundance",
+                "security",
+                "earthy warmth"
+            ],
+            "upright": {
+                "meaning": "Nurturing, practical, abundant, security-focused, earthy warmth. The Queen of Pentacles creates a warm, abundant home and manages resources wisely.",
+                "love": "Nurturing partner. Practical loving relationship.",
+                "career": "Creating abundance. Practical business management."
+            },
+            "reversed": {
+                "meaning": "Neglect, financial insecurity, smothering, work-life imbalance.",
+                "love": "Neglecting home/partner. Smothering love.",
+                "career": "Work-home imbalance. Financial insecurity."
+            },
+            "element": "Earth",
+            "astrology": {
+                "planet": null,
+                "sign": null,
+                "decan": null,
+                "dates": null,
+                "elemental_dignity": "Water of Earth"
+            },
+            "yes_no": {
+                "upright": "yes",
+                "reversed": "no",
+                "summary": "Yes: practical care, comfort and provision"
+            },
+            "traditional_notes": "The face suggests that of a dark woman, whose qualities might be summed up in the idea of greatness of soul; she has also the serious cast of intelligence; she contemplates her symbol and may see worlds therein.",
+            "image": "https://ik.imagekit.io/h3grqt0fh/images/Pentacles13.webp"
+        },
+        {
+            "id": 77,
+            "name": "King of Pentacles",
+            "number": "King",
+            "arcana": "Minor",
+            "suit": "pentacles",
+            "rank": "king",
+            "keywords": [
+                "wealth",
+                "success",
+                "business leadership",
+                "abundance",
+                "generosity"
+            ],
+            "upright": {
+                "meaning": "Wealth, success, business leadership, abundance, generosity. The King of Pentacles has mastered the material world and shares his abundance.",
+                "love": "Generous stable partner. Wealthy in love and resources.",
+                "career": "Successful business leader. Financial mastery."
+            },
+            "reversed": {
+                "meaning": "Greed, wastefulness, poor money management, materialism.",
+                "love": "Materialistic approach to love. Financial control issues.",
+                "career": "Poor business decisions. Financial mismanagement."
+            },
+            "element": "Earth",
+            "astrology": {
+                "planet": null,
+                "sign": null,
+                "decan": null,
+                "dates": null,
+                "elemental_dignity": "Air of Earth"
+            },
+            "yes_no": {
+                "upright": "yes",
+                "reversed": "no",
+                "summary": "Yes: success, wealth and a foundation that holds"
+            },
+            "traditional_notes": "The figure calls for no special description the face is rather dark, suggesting also courage, but somewhat lethargic in tendency. The bull's head should be noted as a recurrent symbol on the throne. The sign of this suit is represented throughout as engraved or blazoned with the pentagram, typifying the correspondence of the four elements in human nature and that by which they may be governed. In many old Tarot packs this suit stood for current coin, money, deniers. I have not invented the substitution of pentacles and I have no special cause to sustain in respect of the alternative. But the consensus of divinatory meanings is on the side of some change, because the cards do not happen to deal especially with questions of money.",
+            "image": "https://ik.imagekit.io/h3grqt0fh/images/Pentacles14.webp"
+        }
+    ]
+}
