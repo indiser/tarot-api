@@ -34,8 +34,8 @@ uvicorn main:app --reload
 python main.py
 ```
 
-API is available at `http://localhost:8000`  
-Interactive docs at `http://localhost:8000/docs`
+API is available at `https://tarot-api-zeta.vercel.app`  
+Interactive docs at `https://tarot-api-zeta.vercel.app/docs`
 
 ---
 
